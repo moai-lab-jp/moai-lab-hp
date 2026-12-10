@@ -150,6 +150,12 @@ ALTERNATES = {
     "about/privacy-policy/": "en/about/privacy-policy/",
 }
 
+# Google Analytics 4
+GA_ID = "G-ZQR3HR222G"
+GA_TAG = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+          '  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
+          f"gtag('js',new Date());gtag('config','{GA_ID}');</script>")
+
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
          '  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900'
@@ -400,6 +406,7 @@ def render(url, meta, body, has_og):
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {GA_TAG}
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(desc)}">
   <meta name="robots" content="{robots}">
