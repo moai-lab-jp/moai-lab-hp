@@ -1,29 +1,35 @@
-<!-- {"title": "生産／製造最適化ソリューション", "description": "生産管理の現状と課題、導入実績のあるアルゴリズムと機械学習を利用したMOAI技術により、スケジューリングやロットサイズ決定など工場内の生産全体を最適化するソリューションをご紹介します。", "nav": "solutions"} -->
+<!-- {"title": "生産計画・スケジューリングの最適化", "description": "自社開発のスケジューリング最適化ソルバーで、段取り替えや設備・人の制約を考慮した生産計画を短時間で作成します。ロットサイズ決定や工程間在庫まで含めた工場全体の最適化に対応します。", "nav": "solutions"} -->
 <section class="page-hero">
   <div class="wrap">
-    <ol class="crumbs"><li><a href="{{root}}">Home</a></li><li><a href="{{root}}solutions/">Solutions</a></li><li>生産／製造最適化</li></ol>
-    <h1>生産／製造最適化</h1>
+    <ol class="crumbs"><li><a href="{{root}}" target="_blank" rel="noopener">Home</a></li><li>Solutions</li><li>生産計画・スケジューリング</li></ol>
+    <h1>生産計画・スケジューリングの最適化</h1>
+    <p class="lead">段取り替え、設備や人員の制約、納期など、現場の条件をそのまま組み込んだ生産計画・スケジュールを短時間で作成します。</p>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
     <div class="sec-head fade-in">
-      <h2>業界の現状</h2>
+      <h2>こんな課題はありませんか</h2>
     </div>
-    <div class="prose fade-in">
-      <p>新しい技術の導入や自動化への対応の遅れによって、従来の経験と勘による生産管理から脱却できないのが現状です。また、データ収集のためのERPシステムの導入に失敗し、多大な損出だけでなく、生産停止に追い込まれるケースも多発しています。一方、顧客ニーズの多様化によって製品数が増加したため無駄な段取り替えが発生したり、労働力の不足から既存の設備の有効利用が難しくなってきています。</p>
-    </div>
+    <ul class="sol-issues">
+      <li class="fade-in">生産計画が担当者の経験と勘に頼り、属人化している</li>
+      <li class="fade-in">品目が増え、段取り替えのムダが増えている</li>
+      <li class="fade-in">既存のスケジューラはルールベースで、計画の質に限界がある</li>
+      <li class="fade-in">計画の作成や変更に時間がかかり、急な変更に対応できない</li>
+    </ul>
   </div>
 </section>
 
 <section class="sec alt">
   <div class="wrap">
     <div class="sec-head fade-in">
-      <h2>ソリューションの現状</h2>
+      <h2>MOAI Labのソリューション</h2>
     </div>
-    <div class="prose fade-in">
-      <p>ERP/MRPベースの生産管理システム、IBP（Integrated Business Planning)の一部としてのシステム、APS（advanced planning and scheduling 先進的スケジューラ）などのソリューションが、さまざまな企業から提供されています。ERP単体の場合には処理的ITだけで最適化は含まれず、IBPの多くは最適化は簡単なルールベース、APSもルールベースのヒューリスティクスューリスが主流です。スケジューリング最適化については、IBM (ILOG OPL) とGoogle (OR Tools)がありますが、実際の問題に適用するのには、カスタマイズが必要になります。</p>
+    <div class="grid cols-3">
+      <div class="card fade-in"><p class="num">01</p><h3>自社開発のスケジューリングソルバー</h3><p>多くの実務で使われてきたアルゴリズムがベースです。国際的な公開ベンチマークで、短い計算時間でも最良解に近い解を出せることを確認しています。</p></div>
+      <div class="card fade-in"><p class="num">02</p><h3>実務の条件をそのまま記述</h3><p>段取り・設備・人員・納期など、現場ごとの細かな条件をモデルに組み込めます。大規模な問題でも短時間で良い計画を求めます。</p></div>
+      <div class="card fade-in"><p class="num">03</p><h3>工場全体の最適化</h3><p>スケジューリングに加え、ロットサイズの決定や工程間の在庫などのモジュールを組み合わせ、工場全体を最適化します。</p></div>
     </div>
   </div>
 </section>
@@ -31,33 +37,53 @@
 <section class="sec">
   <div class="wrap">
     <div class="sec-head fade-in">
-      <h2>MOAIソリューション</h2>
+      <h2>対応できる問題の例</h2>
     </div>
-    <div class="prose fade-in">
-      <p>私たちが提供する生産最適化ソリューションは、多数の企業で導入実績のあるアルゴリズムがベースになっており、実務的な付加条件を容易にスケジューリングモデルに組み込むことが可能になっています。また、過去のデータが豊富にある場合には、機械学習を利用した MOAI技術によって、瞬時に最適化を行うことができます。実際に、数十万程度のジョブをもつ大規模問題例でもリアルタイムに良好な解を算出することに成功しています。さらに、スケジューリング単体ではなく、ロットサイズ決定や工程間の在庫の最適化などのさまざまなモジュールが準備されています。これらのサブモジュールを組み合わせることによって、工場内の生産全体を最適化することが可能になります。</p>
-    </div>
+    <ul class="chips sol-probs fade-in">
+      <li>生産スケジューリング</li>
+      <li>組立・バッチ生産の計画</li>
+      <li>段取り替えの削減</li>
+      <li>ロットサイズの決定</li>
+      <li>ラインへの品目割当</li>
+      <li>工程間在庫の最適化</li>
+    </ul>
+    <p class="sol-note fade-in">ここにない問題もご相談ください。</p>
   </div>
 </section>
 
 <section class="sec alt">
   <div class="wrap">
     <div class="sec-head fade-in">
-      <h2>提供方法</h2>
+      <h2>導入の進め方</h2>
     </div>
-    <figure class="figure fade-in"><img src="{{root}}assets/img/solutions-distribution-solution-17c11462.webp" alt="最適化課題解決フロー" loading="lazy"></figure>
-    <div class="prose mt-m fade-in">
-      <ol>
-        <li>MOAIプラットフォームベースのソリューション提供を行っております。</li>
-        <li>MOAI技術を含む各種最適化技術で解決可能な課題は、MOAIプラットフォームに含まれない課題も適宜対応可能です。</li>
-        <li>無料相談で課題ヒアリングを行い、その後、適切な提案を行います。</li>
-        <li>対応するMOAIプラットフォーム詳細は下記をご覧ください。</li>
-      </ol>
+    <ol class="sol-steps">
+      <li class="fade-in"><b>無料相談</b><span>課題や業務、お持ちのデータを伺い、最適化で解ける形に整理します。</span></li>
+      <li class="fade-in"><b>MOAI Bootcamp（PoC）</b><span>数日で、適用できるか、どれだけ効果があるかを検証します。</span></li>
+      <li class="fade-in"><b>開発・導入</b><span>MOAI Platform・MOAI SaaSをもとに、業務に合わせたシステムを開発します。</span></li>
+      <li class="fade-in"><b>運用・改善</b><span>条件の変化に合わせて、計画の質を高め続けます。</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="tech-foot fade-in">
+      <div class="tech-related">
+        <span>関連する製品・サービス</span>
+        <a class="btn" href="{{root}}products/moai-platform/" target="_blank" rel="noopener">MOAI Platform</a>
+        <a class="btn" href="https://saas.moai-lab.jp/" target="_blank" rel="noopener">MOAI SaaS</a>
+        <a class="btn" href="https://agi.moai-lab.jp/agi4opt/" target="_blank" rel="noopener">AGI4OPT</a>
+      </div>
+      <ul class="tech-links">
+        <li><a href="https://note.com/moai_lab/n/n47ec7e6c364a" target="_blank" rel="noopener">スケジューリングソルバーの比較</a></li>
+        <li><a href="https://note.com/moai_lab/n/ne1736b9e2568" target="_blank" rel="noopener">CPLEXのPython APIでスケジューリング問題を解く！</a></li>
+      </ul>
     </div>
     <div class="cta-band fade-in">
-      <h3>関連商品やサービス</h3>
-      <div class="actions">
-        <a class="btn" href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPTの紹介ページはこちら</a>
-        <a class="btn ghost" href="https://saas.moai-lab.jp/" target="_blank" rel="noopener">MOAI SaaS紹介ページはこちら</a>
+      <p>まずは無料相談で、課題をお聞かせください。</p>
+      <div class="actions center">
+        <a class="btn" href="{{root}}about/contact-us/" target="_blank" rel="noopener">無料相談のお問い合わせ</a>
+        <a class="btn ghost" href="{{root}}demo/" target="_blank" rel="noopener">デモ・お試し</a>
       </div>
     </div>
   </div>

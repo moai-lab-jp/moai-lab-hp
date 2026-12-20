@@ -3,6 +3,11 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/products/agi4opt/",
+      "destination": "https://agi.moai-lab.jp/",
+      "permanent": true
+    },
+    {
       "source": "/home",
       "has": [
         {
@@ -38,6 +43,11 @@
     {
       "source": "/home",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/solutions",
+      "destination": "/#solutions",
       "permanent": true
     }
   ]

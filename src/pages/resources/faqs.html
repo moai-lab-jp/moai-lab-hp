@@ -1,43 +1,116 @@
-<!-- {"title": "よくある質問（FAQ）", "description": "MOAI Labへのよくあるご質問です。MOAI（数理最適化と人工知能の融合技術）とは何か、SCMLとは何か、最適化に用いる手法や計算機、需要予測におすすめの機械学習手法について、参考ブログ記事とあわせてお答えします。", "nav": "resources"} -->
+<!-- {"title": "よくある質問（FAQ）", "description": "MOAI Labへのよくあるご質問です。MOAIとは何か、対応できる業種・課題、導入の流れや費用、データの取り扱い、AGI4OPT・AMPL・MOAI Platformなどの製品、最適化や需要予測の手法についてお答えします。", "nav": "resources"} -->
 <section class="page-hero">
   <div class="wrap">
-    <ol class="crumbs"><li><a href="{{root}}">Home</a></li><li>Resources</li><li>FAQs</li></ol>
-    <h1>FAQs</h1>
+    <ol class="crumbs"><li><a href="{{root}}" target="_blank" rel="noopener">Home</a></li><li>Resources</li><li>FAQs</li></ol>
+    <h1>よくある質問</h1>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
+    <nav class="faq-nav fade-in">
+      <a href="#faq-1">MOAI Labと技術について</a>
+      <a href="#faq-2">導入・費用について</a>
+      <a href="#faq-3">製品について</a>
+      <a href="#faq-4">最適化・予測の手法について</a>
+    </nav>
+    <h2 class="faq-group fade-in" id="faq-1">MOAI Labと技術について</h2>
     <div class="faq center fade-in">
       <details open>
         <summary>MOAIとは何ですか？</summary>
         <div class="answer">
-          <p>MOAIとは（数理）最適化（Mathematical Optimizatoin）と人工知能（Artificial Intelligence）を融合した技術です。詳しくは下記のブログ記事をご覧ください。</p>
-          <p><a href="https://note.com/moai_lab/n/nb28898e99919" target="_blank" rel="noopener">機械学習と数理最適化の融合のご紹介</a></p>
-          <p><a href="https://note.com/moai_lab/n/n0bcbea2d64ef" target="_blank" rel="noopener">MOAIサプライチェーン最適化ソリューションのご紹介</a></p>
-          <p><a href="https://note.com/moai_lab/n/na58244966c65" target="_blank" rel="noopener">MOAI技術の有効性を実証する実務的な実験例</a></p>
+          <p>MOAIは、数理最適化やメタヒューリスティクスなどの最適化技術（Mathematical Optimization）と、人工知能（Artificial Intelligence）を融合した技術です。AIの予測をもとに最適な計画を立てるだけでなく、大規模で複雑な問題を短時間で解いたり、AIエージェントによって専門知識がなくても最適化を使えるようにしたりします。</p>
+          <p>詳しくは<a href="{{root}}resources/technology-intro/" target="_blank" rel="noopener">技術紹介</a>をご覧ください。</p>
         </div>
       </details>
       <details>
-        <summary>SCMLとは何ですか？</summary>
+        <summary>どのような業種・課題に対応していますか？</summary>
         <div class="answer">
-          <p>SCML (Supply Chain Modeling Language) は，弊社CTOの久保が提案したサプライチェーンを統一的に記述するための言語です。実際には、Pythonのクラスとして提供され、クラスのインスタンスを組み合わせることによってさまざまなサプライチェーンのモデルを記述できます。</p>
+          <p>生産・製造、輸送・配送、需要予測と在庫、サプライチェーン設計、人員配置、エネルギー、防災計画など、計画や資源の配分を決める業務に幅広く対応しています。業種ごとの例は<a href="{{root}}#solutions" target="_blank" rel="noopener">ソリューション</a>をご覧ください。ここにない課題も、お気軽にご相談ください。</p>
         </div>
       </details>
       <details>
-        <summary>どのような手法／計算機を用いて最適化を行うのが良いのですか？</summary>
+        <summary>どんな企業でも利用できますか？</summary>
         <div class="answer">
-          <p>ケースバイケースです。是非一度ご相談ください。</p>
-          <p>参考ブログ記事：<a href="https://note.com/moai_lab/n/nf9b5fb55753f?magazine_key=m223e820cda16" target="_blank" rel="noopener">MOAIで推奨される計算機のスペック</a></p>
+          <p>はい。中堅・中小企業から大手企業まで、業種・規模を問わずご支援しています。小さな検証から始めて、効果を確かめながら広げていくこともできます。</p>
+        </div>
+      </details>
+    </div>
+    <h2 class="faq-group fade-in" id="faq-2">導入・費用について</h2>
+    <div class="faq center fade-in">
+      <details>
+        <summary>導入までの流れを教えてください。</summary>
+        <div class="answer">
+          <p>まずは無料相談で、課題や現在の業務、お持ちのデータをお聞きします。そのうえで、短期間の検証（PoC）で効果を数字で確かめ、システムの導入・運用へと進みます。導入後も、条件の変化に合わせて改善を続けます。</p>
+          <p>AMPLなど無料トライアルのあるソフトウェアは、まずご自身でお試しいただくこともできます。お試しの方法は<a href="{{root}}demo/" target="_blank" rel="noopener">デモ・お試し</a>をご覧ください。</p>
         </div>
       </details>
       <details>
-        <summary>需要予測のためには，どのような機械学習手法がおすすめですか？</summary>
+        <summary>効果を短期間で確かめることはできますか？</summary>
         <div class="answer">
-          <p>ケースバイケースです。AutoMLとAutoOptを推奨しています。</p>
-          <p>参考ブログ記事：<a href="https://note.com/moai_lab/n/n01b90537e853?magazine_key=m223e820cda16" target="_blank" rel="noopener">時系列基盤モデルについての正しい解説</a></p>
+          <p><a href="{{root}}resources/news/moai_bootcamp/" target="_blank" rel="noopener">MOAI Bootcamp</a>では、お客様の実際の課題を題材に、3日間でプロトタイプを作って効果を検証します。本格的な投資の前に、コストや利益への効果を数字で確認できます。</p>
         </div>
       </details>
+      <details>
+        <summary>費用はどのくらいかかりますか？</summary>
+        <div class="answer">
+          <p>課題の大きさや提供方法（クラウド、API、オンプレミス）によって異なります。企業規模や目的に合わせてプランをご提案しますので、<a href="{{root}}about/contact-us/" target="_blank" rel="noopener">お問い合わせ</a>ください。</p>
+        </div>
+      </details>
+      <details>
+        <summary>自社のシステムに組み込んだり、オンプレミスで使ったりできますか？</summary>
+        <div class="answer">
+          <p>はい。クラウドでのご利用のほか、API連携による自社システムへの組み込みや、オンプレミスでの導入にも対応しています。</p>
+        </div>
+      </details>
+      <details>
+        <summary>データの取り扱いやセキュリティは大丈夫ですか？</summary>
+        <div class="answer">
+          <p>はい、ご安心ください。MOAI Labのサービスは、セキュリティ対策の整ったクラウド環境で提供しています。</p>
+          <p>クラウドでのご利用のほか、お使いのAIから利用する方法や、データを社外に出さずにお客様の環境で運用する方法など、複数のプランをご用意しています。お客様のセキュリティ要件や運用方針を伺い、最適な構成をご提案します。</p>
+          <p>お預かりするデータは、<a href="{{root}}about/security-policy/" target="_blank" rel="noopener">情報セキュリティーポリシー</a>と<a href="{{root}}about/privacy-policy/" target="_blank" rel="noopener">プライバシーポリシー</a>に沿って適切に管理します。</p>
+        </div>
+      </details>
+    </div>
+    <h2 class="faq-group fade-in" id="faq-3">製品について</h2>
+    <div class="faq center fade-in">
+      <details>
+        <summary>AGI4OPTとは何ですか？</summary>
+        <div class="answer">
+          <p>ChatGPTやClaudeなどの汎用AIに、数理最適化の専門知識をアドオンとして追加するAIサービスです。課題とデータを渡すだけで、分析から解決案の計算・検証、ダッシュボードや業務アプリの作成までを支援します。サプライチェーンに特化した「AGI4SCM」もあります。詳しくは<a href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPTのサイト</a>をご覧ください。</p>
+        </div>
+      </details>
+      <details>
+        <summary>AMPLを試すことはできますか？</summary>
+        <div class="answer">
+          <p>商用版と同じ機能で1か月お試しいただける無料トライアル、変数の数に制限のある無償デモ版、アカデミック版があります。詳しくは<a href="{{root}}products/ampl/#trial" target="_blank" rel="noopener">AMPLのページ</a>をご覧ください。MOAI Labは、AMPLの日本国内総代理店です。</p>
+        </div>
+      </details>
+      <details>
+        <summary>MOAI Platformには何が含まれていますか？</summary>
+        <div class="answer">
+          <p>最適化ソルバーやアルゴリズムを300以上搭載した、意思決定モデルづくりのためのコアモジュールです。ソルバー単体でのご購入もできます。詳しくは<a href="{{root}}products/moai-platform/" target="_blank" rel="noopener">MOAI Platformのページ</a>をご覧ください。</p>
+        </div>
+      </details>
+    </div>
+    <h2 class="faq-group fade-in" id="faq-4">最適化・予測の手法について</h2>
+    <div class="faq center fade-in">
+      <details>
+        <summary>どのような手法や計算機で最適化を行うのが良いですか？</summary>
+        <div class="answer">
+          <p>問題の構造や規模、データによって異なります。数理最適化、メタヒューリスティクス、機械学習などから、問題に合った手法を選びます。ぜひ一度ご相談ください。</p>
+        </div>
+      </details>
+      <details>
+        <summary>需要予測には、どのような手法がおすすめですか？</summary>
+        <div class="answer">
+          <p>万能な予測モデルはなく、データと業務によって適した手法が変わります。統計モデルから機械学習、AutoML、時系列基盤モデルまでを比較して、問題に応じて使い分けることをおすすめしています。</p>
+        </div>
+      </details>
+    </div>
+    <div class="cta-band mt-l fade-in">
+      <p>ここにないご質問も、お気軽にお問い合わせください。</p>
+      <div class="actions center"><a class="btn" href="{{root}}about/contact-us/" target="_blank" rel="noopener">お問い合わせ</a></div>
     </div>
   </div>
 </section>

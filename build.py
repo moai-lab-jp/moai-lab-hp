@@ -34,7 +34,7 @@ OUT = os.path.join(HERE, "site")
 
 BASE_URL = "https://www.moai-lab.jp"
 SITE_NAME = {"ja": "MOAI Lab", "en": "MOAI Lab"}
-OG_IMAGE = "assets/img/og-image.jpg"  # SNS共有用（1200×630）。src/assets/img/ に置けば自動で使われる
+OG_IMAGE = "assets/img/og-image-v2.jpg"  # SNS共有用（1200×630）。src/assets/img/ に置けば自動で使われる
 
 # 会社情報（トップページの構造化データ Organization に入る）
 ORG = {
@@ -77,14 +77,13 @@ NAV = {
     "ja": [
         ("Home", ""),
         ("Solutions", [
-            ("ソリューション一覧", "solutions/"),
-            ("Supply Chain最適化", "solutions/supply-chain-design-solution/"),
-            ("需要予測と在庫最適化", "solutions/forecasting-inventory-solution/"),
-            ("生産／製造最適化", "solutions/manufacturing-solution/"),
-            ("輸送／配送最適化", "solutions/distribution-solution/"),
-            ("人員配置最適化", "solutions/workforce-planning-solution/"),
-            ("エネルギー最適化", "solutions/energy-solution/"),
-            ("防災計画最適化", "solutions/humanitarian_logistics/"),
+            ("サプライチェーン設計", "solutions/supply-chain-design-solution/"),
+            ("需要予測・在庫最適化", "solutions/forecasting-inventory-solution/"),
+            ("生産計画・スケジューリング", "solutions/manufacturing-solution/"),
+            ("配送・輸送計画", "solutions/distribution-solution/"),
+            ("シフト・人員配置", "solutions/workforce-planning-solution/"),
+            ("電力・エネルギー", "solutions/energy-solution/"),
+            ("防災計画", "solutions/humanitarian_logistics/"),
         ], "solutions"),
         ("Products", [
             ("MOAI Platform", "products/moai-platform/"),
@@ -123,7 +122,7 @@ TEXT = {
     "ja": {
         "skip": "本文へ移動", "menu": "メニュー", "contact": "お問い合わせ", "contact_href": "about/contact-us/",
         "lang_label": "English", "lang_href": "en/", "home_href": "",
-        "tagline": "数理最適化（MO）とAIを融合した「MOAI Technology」で、ビジネスの意思決定を最適化します。",
+        "tagline": "数理最適化とAIで、予測や分析だけでは終わらない最適な計画を導き、企業の意思決定の最適化・自動化を支援します。",
         "copyright": "MOAI Lab Inc. 2024-2026",
         "foot_cta": [
             ("無料相談", "モジュールやスキルなどの個別機能から、完成品のSaaSまで、クラウド、API連携、オンプレミスに柔軟に対応。企業規模や導入目的に応じた最適なプランをご提案します。", "無料相談", "about/contact-us/"),

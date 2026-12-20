@@ -1,17 +1,26 @@
-<!-- {"title": "AMPL — 数理最適化モデリング言語の販売・導入支援", "description": "数理最適化モデリング言語AMPLの概要です。主な特徴、実務で効く強み、対応する商用・オープンソースの最適化ソルバー、AIを用いた自動コーディング、関連セミナー、マニュアル、無料トライアルをご案内します。当社はAMPLの日本国内総販売代理店です。", "nav": "products"} -->
+<!-- {"title": "AMPL — 数理最適化モデリング言語の販売・導入支援", "description": "数理最適化モデリング言語AMPLの概要です。主な特徴、実務で効く強み、対応する商用・オープンソースの最適化ソルバー、関連セミナー、マニュアル、無料トライアルをご案内します。当社はAMPLの日本国内総販売代理店です。", "nav": "products"} -->
 <section class="page-hero">
   <div class="wrap">
-    <ol class="crumbs"><li><a href="{{root}}">Home</a></li><li>Products</li><li>AMPL</li></ol>
-    <h1>数理最適化モデリング言語 AMPLの概要</h1>
+    <ol class="crumbs"><li><a href="{{root}}" target="_blank" rel="noopener">Home</a></li><li>Products</li><li>AMPL</li></ol>
+    <h1>AMPL</h1>
+    <p class="lead">数式に近い形で最適化モデルを書ける、世界標準の数理最適化モデリング言語です。</p>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
-    <div class="prose wide fade-in">
-      <p>数理最適化モデリング言語 <strong>AMPL（A Mathematical Programming Language）</strong> は、数理最適化モデルを記述するための高水準モデリング言語です。</p>
-      <p>開発元のAMPL Optimization社によれば、利用組織は<strong>50か国</strong>以上に及び、UPS、Siemens、Rio Tinto、U.S. ARMY、LinkedIn、ENGIE、O'Shaughnessy Asset Managementなど、<strong>物流、製造、資源、エネルギー、IT、金融、政府機関と幅広い分野で採用</strong>されています。同社は、AMPLで構築された最適化モデルが影響を与えた収益を2,000億ドル以上（約30兆円）、AMPLベースのシステムによる運用コスト削減額を5億ドル以上（約750億円）としています。※ 1ドル150円で換算。</p>
-      <p>当社は、AMPL の「日本国内総販売代理店」として、AMPLや各種最適化ソルバーの販売・導入支援・技術サポートを一括してご提供しております。</p>
+    <div class="sec-head center fade-in">
+      <p class="lead"><span class="sent"><strong>AMPL</strong>は、数理最適化のモデルを記述するためのモデリング言語です。</span><br>物流・製造・資源・エネルギー・IT・金融・政府機関など、世界中の幅広い分野で使われています。</p>
+    </div>
+    <div class="stats ampl-stats fade-in">
+      <div class="stat"><b>50か国以上</b><span>AMPLを利用している組織の国の数</span></div>
+      <div class="stat"><b>約30兆円</b><span>AMPLの最適化モデルが関わった収益<br>（2,000億ドル以上）</span></div>
+      <div class="stat"><b>約750億円</b><span>AMPLを使ったシステムによる運用コストの削減額<br>（5億ドル以上）</span></div>
+    </div>
+    <p class="ampl-users fade-in"><span>主な採用組織</span>UPS、Siemens、Rio Tinto、U.S. Army、LinkedIn、ENGIE、O'Shaughnessy Asset Management など</p>
+    <p class="ampl-note fade-in">※ 開発元AMPL Optimization社の公表値。1ドル150円で換算。</p>
+    <div class="ampl-agent fade-in">
+      <p><strong>MOAI Labは、AMPLの日本国内総販売代理店です。</strong><br>AMPLと各種最適化ソルバーの販売から、導入支援、技術サポートまで、まとめてご提供します。</p>
     </div>
   </div>
 </section>
@@ -23,26 +32,33 @@
     </div>
     <div class="grid cols-3">
       <div class="card fade-in">
-        <h3>数式をそのままコードに</h3>
-        <p>変数・パラメータ・集合・目的関数・制約条件といったモデルの構成要素を自然な数式表記に近い形で表現できます。複雑なモデルも短く、読みやすく記述できます。</p>
+        <h3>数式に近い形で書ける</h3>
+        <p>変数・パラメータ・集合・目的関数・制約条件を、数式に近い書き方で表現できます。複雑なモデルも、短く読みやすく書けます。</p>
       </div>
       <div class="card fade-in">
-        <h3>幅広い問題クラスに対応</h3>
-        <p>線形・整数・非線形最適化など多様な最適化問題を、直感的かつ効率的に表現でき、ソルバー非依存の設計により、問題規模や性能要件、コストに応じた柔軟な運用が可能です。</p>
-        <p>バックエンドの最適化ソルバーとしては、Gurobi、CPLEX、Xpress などの商用ソルバーから、CBC、HiGHS などのオープンソースソルバーまで幅広く対応しています。</p>
+        <h3>モデルとデータを分けて管理</h3>
+        <p>モデルの構造（変数・目的関数・制約条件）と、数値データ（係数・上下限など）を分けて管理します。同じモデルを別のデータで使い回せ、大規模なデータにも対応しやすくなります。</p>
       </div>
       <div class="card fade-in">
-        <h3>モデル、データ、ソルバーの分離</h3>
-        <p>最適化モデル構造 （変数、目的関数、制約条件）と数値データ（係数、上下限など）を分離管理する設計により、モデルの再利用性が高く、大規模データにも容易に対応できます。</p>
-        <p>また、特定ソルバーの構文に縛られません。一度モデルを書けば、線形計画・混合整数計画・非線形計画など問題タイプや予算に応じて、商用ソルバーとオープンソースソルバーを自由に選択・切り替えできます。</p>
+        <h3>ソルバーを自由に切り替えられる</h3>
+        <p>線形・整数・非線形など、さまざまな最適化問題を扱えます。モデルは特定のソルバーに依存しないため、一度書けば、問題の種類や規模、予算に合わせてソルバーを切り替えられます。</p>
+        <p><a class="more" href="#commercial-solvers">対応ソルバーを見る</a></p>
       </div>
       <div class="card fade-in">
-        <h3>大規模ほど差が出る</h3>
-        <p>AMPLの処理系はC言語で実装されており、Pythonベースのモデリングと比べてモデル生成が圧倒的に高速です。大規模問題ではこの差が効いてきます。加えて前処理（presolve）機能が非常に強力で、ソルバー単体で実行するより速く難問が解けるケースがあります。</p>
+        <h3>大規模な問題ほど速い</h3>
+        <p>AMPLの処理系はC言語で作られており、Pythonベースのモデリングツールより、モデルの生成が大幅に速く、大規模な問題ほど差が出ます。強力な前処理（presolve）により、ソルバー単体より速く解ける場合もあります。</p>
+        <p><a class="more" href="https://note.com/moai_lab/n/ne58d2176ba3d" target="_blank" rel="noopener">AMPL・Pyomo・JuMP・GAMSの比較（note記事）</a></p>
       </div>
-      <div class="card fade-in">
+      <div class="card fade-in span-2">
         <h3>AIと相性が良い</h3>
-        <p>長年世界中で使われてきた結果、大規模言語モデルの学習データには大量のAMPLコードが含まれています。そのため、AIが得意とするプログラミング言語の一つになっています。AMPLは機能が豊富なぶんハルシネーションへの備えは必要ですが、適切なガードレールを設ければ、自然言語による問題説明からのAMPLコード生成は容易です。</p>
+        <p>AMPLは長年使われてきたため、AIの学習データに多くのコードが含まれ、AIが得意とする言語の一つです。MOAI LabのAIエージェント<a href="https://agi.moai-lab.jp/agi4opt/" target="_blank" rel="noopener">AGI4OPT</a>も、内部でAMPLを使っています。</p>
+        <p class="note">他のAIサービスとの比較（note記事）</p>
+        <ul class="link-list">
+          <li><a href="https://note.com/moai_lab/n/n044f403d1977" target="_blank" rel="noopener">Gurobot vs AGI4OPT（献立問題）</a></li>
+          <li><a href="https://note.com/moai_lab/n/nbf37f1eac804" target="_blank" rel="noopener">Gurobi vs AGI4OPT (2)（配送計画）</a></li>
+          <li><a href="https://note.com/moai_lab/n/n8b531e28abf8" target="_blank" rel="noopener">Manus vs AGI4OPT（献立問題）</a></li>
+        </ul>
+        <p class="note fine">※ 比較の結果は、AMPLだけによるものではありません。AGI4OPTに組み込んだ最適化のノウハウの効果も含まれています。</p>
       </div>
     </div>
   </div>
@@ -56,16 +72,29 @@
     <div class="grid cols-3">
       <div class="card accent fade-in">
         <h3>高い安定性と信頼性</h3>
-        <p>AMPLは1985年、ベル研究所のRobert Fourer、David M. Gay、そして『プログラミング言語C』の共著者として知られるBrian W. Kernighanによって開発されました。以来40年にわたり、世界中の企業・政府機関・研究機関で使われ続けています。長い実績と技術的蓄積に裏打ちされた安定性は、失敗の許されない実ビジネスの現場でこそ価値を発揮します。</p>
+        <p>AMPLは1985年に、ベル研究所のRobert Fourer、David M. Gay、Brian W. Kernighan（『プログラミング言語C』の共著者）が開発しました。以来40年にわたり、世界中の企業・政府機関・研究機関で使われてきました。この実績に支えられた安定性は、失敗が許されない実務の現場で役立ちます。</p>
       </div>
       <div class="card accent fade-in">
         <h3>組み込みは自由自在</h3>
-        <p>Python、R、C#、C++、Java、MATLAB、Cの公式APIが全ライセンスに無償で付属し、既存システムの中からモデルの生成・更新・求解を制御できます。pandasや業務データベース、Colab・VS Code、AWS/Azure/GCP、Streamlitまで、実務の流れを止めずに最適化を導入できます。<a href="https://ampl.com/products/ampl/integrations/#programming-languages-apis" target="_blank" rel="noopener">詳細</a></p>
+        <p>Python、R、C#、C++、Java、MATLABの公式APIが、すべてのライセンスに無償で付いています。既存のシステムからモデルの生成・更新・求解を操作でき、今の業務の流れのまま最適化を取り入れられます。主な連携先は下の表のとおりです。</p>
       </div>
       <div class="card accent fade-in">
         <h3>想定外の変化に強い</h3>
-        <p>最初は線形だと思っていたモデルに非線形項や整数変数が必要になる。扱う問題例が想定より大規模になる。最適化プロジェクトでは日常的に起こることです。AMPLなら、無料ソルバーから商用ソルバーへ気軽に移行でき、逆に開発は商用ソルバーで時短し、運用は無料ソルバーで回すという選択も可能です。</p>
+        <p>線形だと思っていたモデルに非線形の項や整数変数が必要になる、問題が想定より大きくなる。最適化のプロジェクトでは、よくあることです。AMPLなら、無料のソルバーから商用ソルバーへ簡単に移行できます。反対に、開発は商用ソルバーで速く進め、運用は無料のソルバーで行うこともできます。</p>
       </div>
+    </div>
+    <div class="integrations mt-m fade-in">
+      <h3>主な連携先</h3>
+      <table>
+        <tbody>
+          <tr><th>プログラミング言語API</th><td>Python（amplpy）、R、C#、C++、Java、MATLAB</td></tr>
+          <tr><th>データ</th><td>pandas、NumPy、Excel、CSV、MySQL、Microsoft SQL Server、PostgreSQL</td></tr>
+          <tr><th>開発環境</th><td>Google Colab、VS Code、Jupyter Notebook</td></tr>
+          <tr><th>クラウド・計算環境</th><td>AWS、Microsoft Azure、Google Cloud、Docker、NEOS Server、バッチ処理、並列計算</td></tr>
+          <tr><th>アプリ化</th><td>Streamlit</td></tr>
+        </tbody>
+      </table>
+      <p class="note">出典：<a href="https://ampl.com/products/ampl/integrations/" target="_blank" rel="noopener">AMPL公式サイト（Integrations）</a></p>
     </div>
   </div>
 </section>
@@ -74,46 +103,48 @@
   <div class="wrap">
     <div class="sec-head fade-in">
       <h2>商用最適化ソルバー</h2>
-      <p class="lead">当社では、商用ソルバーとして Gurobi、CPLEX、Xpress、COPT、Knitro、CONOPT、MINOS、SNOPT、Baronを取り扱っております。その他の商用ソルバーをご希望の場合はお問い合わせください。</p>
+      <p class="lead">MOAI Labでは、次の商用ソルバーを取り扱っています。</p>
     </div>
+    <h3 class="solver-group fade-in">線形・混合整数最適化（LP・MIP）</h3>
     <div class="grid cols-4">
       <div class="card fade-in">
         <h3>Gurobi Optimizer</h3>
-        <p>線形最適化（LP）、混合整数最適化（MIP）、および二次最適化（QP）に対応する業界屈指のソルバーで、その卓越した高速性、ロバスト性、スケーラビリティで知られています。</p>
+        <p>線形最適化（LP）・混合整数最適化（MIP）・二次最適化（QP）に対応する、業界トップクラスのソルバーです。速さ、安定性、大規模な問題への強さで知られています。</p>
       </div>
       <div class="card fade-in">
         <h3>IBM ILOG CPLEX</h3>
-        <p>大規模な線形最適化および混合整数最適化問題を高性能に解くソルバーで、ロバストなアルゴリズムが特長です。</p>
+        <p>大規模な線形最適化・混合整数最適化の問題を、高い性能で解くソルバーです。安定したアルゴリズムが特長です。</p>
       </div>
       <div class="card fade-in">
         <h3>FICO Xpress</h3>
-        <p>複雑な線形および混合整数モデル向けの先進的ソルバーで、高い性能と柔軟性を提供します。</p>
+        <p>複雑な線形・混合整数モデル向けのソルバーで、高い性能と柔軟性を備えています。</p>
       </div>
       <div class="card fade-in">
         <h3>COPT</h3>
-        <p>線形・整数最適化問題に対応する競争力のあるソルバーで、速度とスケーラビリティ、最新のアルゴリズム革新に最適化されています。</p>
+        <p>線形・整数最適化の問題に対応するソルバーです。最新のアルゴリズムを取り入れ、速さと大規模な問題への強さを両立しています。</p>
       </div>
     </div>
+    <h3 class="solver-group fade-in">非線形最適化・大域的最適化（NLP・MINLP）</h3>
     <div class="grid cols-3">
       <div class="card fade-in">
         <h3>Artelys Knitro</h3>
-        <p>先進的アルゴリズムを備えた大規模最適化向けの非線形ソルバーです。</p>
+        <p>大規模な問題向けの非線形最適化ソルバーで、先進的なアルゴリズムを備えています。</p>
       </div>
       <div class="card fade-in">
         <h3>CONOPT</h3>
-        <p>スムーズな非線形問題に適したソルバーで、工学や経済分野で広く使われています。</p>
+        <p>滑らかな非線形問題に適したソルバーで、工学や経済の分野で広く使われています。</p>
       </div>
       <div class="card fade-in">
         <h3>SNOPT</h3>
-        <p>航空宇宙や工学分野に特に適した、疎な大規模非線形モデル向けに最適化されたソルバーです。</p>
+        <p>疎な（ゼロの多い）大規模非線形モデル向けのソルバーで、航空宇宙や工学の分野に特に向いています。</p>
       </div>
       <div class="card fade-in">
         <h3>MINOS</h3>
-        <p>制約付き非線形最適化問題に対して信頼性の高いソルバーで、エネルギーや物流分野でよく用いられています。</p>
+        <p>制約付きの非線形最適化問題を安定して解くソルバーで、エネルギーや物流の分野でよく使われています。</p>
       </div>
       <div class="card fade-in">
-        <h3>Baron</h3>
-        <p>非凸問題に対してグローバル最適性を保証する強力なグローバル最適化ソルバーです。</p>
+        <h3>BARON</h3>
+        <p>非凸の問題でも、全体の最適解（グローバル最適解）であることを保証できる大域的最適化ソルバーです。</p>
       </div>
     </div>
   </div>
@@ -124,108 +155,60 @@
     <div class="sec-head fade-in">
       <h2>オープンソース最適化ソルバー</h2>
     </div>
-    <div class="grid cols-2">
+    <h3 class="solver-group fade-in">線形・混合整数最適化（LP・MIP）</h3>
+    <div class="grid cols-3">
       <div class="card fade-in">
         <h3>CBC</h3>
-        <p>COIN Branch and Cut（CBC）は、C++で書かれたオープンソースの混合整数線形最適化（MILP）ソルバーです。カスタムの分枝カット法ソルバーを構築するためのライブラリとして利用でき、単体の実行ファイルとしても使えます。</p>
+        <p>COIN Branch and Cut（CBC）は、C++で書かれた混合整数線形最適化（MILP）のオープンソースソルバーです。単体のプログラムとしても、独自の分枝カット法ソルバーを作るためのライブラリとしても使えます。</p>
       </div>
       <div class="card fade-in">
         <h3>HiGHS</h3>
-        <p>HiGHSは、線形最適化（LP）・混合整数最適化（MIP）・凸二次最適化（QP）に対応するオープンソースソルバーです。C++で開発され、MITライセンスのもとで公開されています。C、Python、Julia、Rust、JavaScript、Fortran、C# など、複数の言語インターフェースを備えています。</p>
+        <p>線形最適化（LP）・混合整数最適化（MIP）・凸二次最適化（QP）に対応するオープンソースソルバーです。C++で開発され、MITライセンスで公開されています。C、Python、Julia、Rust、JavaScript、Fortran、C#などから使えます。</p>
       </div>
       <div class="card fade-in">
+        <h3>SCIP</h3>
+        <p>非商用では最速クラスの混合整数最適化（MIP）ソルバーです。混合整数非線形最適化（MINLP）にも対応し、分枝カット価格法などの独自アルゴリズムを組み込むためのフレームワークとしても使われています。</p>
+      </div>
+      <div class="card fade-in">
+        <h3>GCG</h3>
+        <p>分解法を使う混合整数最適化（MIP）ソルバーです。モデルの構造を自動で見つけてダンツィク・ウルフ分解やベンダーズ分解を行い、利用者が分解の方法を指定しなくても解けます。</p>
+      </div>
+      <div class="card fade-in">
+        <h3>NVIDIA cuOpt</h3>
+        <p>GPUで計算を高速化するオープンソースの最適化エンジンです。大規模な線形最適化（LP）や混合整数最適化（MIP）を、短時間で解くことを目指しています。NVIDIA製GPUとLinux環境（WindowsはWSL2）が必要です。</p>
+      </div>
+    </div>
+    <h3 class="solver-group fade-in">非線形最適化・混合整数非線形最適化（NLP・MINLP）</h3>
+    <div class="grid cols-3">
+      <div class="card fade-in">
         <h3>IPOPT</h3>
-        <p>IPOPTは、大規模非線形最適化のオープンソースソルバーです。滑らかな制約を持つ連続最適化問題を対象とし、変数・制約が数万規模に及ぶモデルでも安定して解を求められます。</p>
+        <p>大規模な非線形最適化のオープンソースソルバーです。滑らかな制約を持つ連続最適化問題が対象で、変数や制約が数万規模のモデルでも安定して解けます。</p>
       </div>
       <div class="card fade-in">
         <h3>Bonmin</h3>
-        <p>Bonminは、混合整数非線形最適化（MINLP）のオープンソースソルバーです。分枝限定法と内点法を組み合わせることで、離散変数と連続変数が混在するモデルを効率的に処理します。</p>
+        <p>混合整数非線形最適化（MINLP）のオープンソースソルバーです。分枝限定法と内点法を組み合わせ、整数変数と連続変数が混ざったモデルを効率よく解きます。</p>
+      </div>
+      <div class="card fade-in">
+        <h3>Couenne</h3>
+        <p>非凸な混合整数非線形最適化（MINLP）の大域的最適解を求めるオープンソースソルバーです。空間分枝限定法に、線形化や変数の範囲を絞り込む手法を組み合わせています。</p>
       </div>
     </div>
-    <div class="prose wide fade-in">
-      <p>このほか、オープンソースソルバーであるSCIP、GCG、Couenne、NVIDIA cuOptなどとも連携可能です。</p>
-      <p>掲載内容は予告なく変更される場合があります。最新情報は下記の公式サイトにてご確認ください。</p>
-      <p><a href="https://dev.ampl.com/solvers/index.html" target="_blank" rel="noopener">https://dev.ampl.com/solvers/index.html</a></p>
-    </div>
+    <p class="note solver-src fade-in">各ソルバーの詳細は、<a href="https://dev.ampl.com/solvers/index.html" target="_blank" rel="noopener">AMPL公式サイトのソルバー一覧</a>をご覧ください。</p>
   </div>
 </section>
 
 <section class="sec alt" id="solver-problems">
   <div class="wrap">
     <div class="sec-head fade-in">
-      <h2>各ソルバーの対応可能な問題</h2>
+      <h2>ソルバーごとの対応問題</h2>
     </div>
-    <div class="grid cols-2">
+    <div class="grid cols-2 solver-tables">
       <figure class="figure fade-in">
         <img src="{{root}}assets/img/products-ampl-7bc6d73f.webp" alt="各ソルバーが対応する問題クラスの一覧表（LP、MILP、QP、MIQP、QCP、Conic、NLP）" loading="lazy">
       </figure>
       <figure class="figure fade-in">
         <img src="{{root}}assets/img/products-ampl-fb603d72.webp" alt="非線形ソルバーが対応する問題クラスの一覧表（NLP、MINLP、Global、MP）" loading="lazy">
       </figure>
-    </div>
-    <div class="prose wide fade-in">
-      <p>掲載内容は予告なく変更される場合があります。最新情報は下記の公式サイトにてご確認ください。</p>
-      <p><a href="https://dev.ampl.com/solvers/index.html" target="_blank" rel="noopener">https://dev.ampl.com/solvers/index.html</a></p>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="ai-coding">
-  <div class="wrap">
-    <div class="sec-head fade-in">
-      <h2>AIを用いたAMPL自動コーディング</h2>
-      <p class="lead">Google Gemini（Gem）を活用して AMPLモデルの自動生成をサポートするアプリを公開しました。</p>
-      <p class="lead">数理最適化の専門知識がなくても、自然言語で要件を入力するだけで、AMPLコードを自動的に生成できます。</p>
-    </div>
-    <div class="prose wide fade-in">
-      <h3>特徴</h3>
-    </div>
-    <div class="grid cols-3 mt-s">
-      <div class="card fade-in">
-        <p class="kicker"><strong>開発時間の大幅短縮</strong></p>
-        <ul>
-          <li>自然言語で解きたい問題文を入力するだけで、AMPLコードが自動生成されます。</li>
-          <li>手作業でモデルを組む場合に比べ、開発時間を大幅に短縮できます。</li>
-        </ul>
-      </div>
-      <div class="card fade-in">
-        <p class="kicker"><strong>専門知識が不要</strong></p>
-        <ul>
-          <li>高度なAMPLや数理最適化の知識がなくても利用可能です。</li>
-          <li>AMPLのモデルを自動で生成可能で、生成されたAMPLコードはダウンロード可能</li>
-        </ul>
-      </div>
-      <div class="card fade-in">
-        <p class="kicker"><strong>無料で利用可能</strong></p>
-        <ul>
-          <li>アカデミック、商用問わず無料でご利用いただけます。</li>
-        </ul>
-      </div>
-    </div>
-    <div class="prose wide fade-in">
-      <h3>使い方</h3>
-      <p>手順１：問題文をテキストまたはマークダウンで入力します。</p>
-      <p>ご注意：問題文以外の文章は入力しないでください。</p>
-      <p>手順２：送信ボタンを押すと自動でAMPL定式化コードが生成されます。Canvasを押すとコードが画面の右側に表示されます。</p>
-      <p>ご注意：生成されたコードの部分修正指示はできません。</p>
-      <p>入力例</p>
-      <figure class="figure plain">
-        <img src="{{root}}assets/img/products-ampl-9d94a82a.webp" alt="AMPL自動コーディングの入力例" loading="lazy">
-      </figure>
-      <p>出力例</p>
-      <figure class="figure plain">
-        <img src="{{root}}assets/img/products-ampl-38c38be5.webp" alt="AMPL自動コーディングの出力例（1）" loading="lazy">
-      </figure>
-      <figure class="figure plain">
-        <img src="{{root}}assets/img/products-ampl-d13457e5.webp" alt="AMPL自動コーディングの出力例（2）" loading="lazy">
-      </figure>
-    </div>
-    <div class="actions mt-m">
-      <a class="btn" href="https://gemini.google.com/gem/18r2MQYiAc4K1c0nZwC-m4tX2i8CdD6PP?usp=sharing" target="_blank" rel="noopener">AMPL自動コーディング用Google Gemini Gem （無料）</a>
-    </div>
-    <div class="prose mt-l fade-in">
-      <p>Google Gemini Gemを用いたAMPL自動コーディング解説動画</p>
-      <div class="video"><iframe src="https://www.youtube.com/embed/Owyx79d1Xqo" title="Google Gemini Gemを用いたAMPL自動コーディング解説動画" allowfullscreen loading="lazy"></iframe></div>
     </div>
   </div>
 </section>
@@ -236,25 +219,28 @@
       <h2>AMPL関連セミナー</h2>
     </div>
     <div class="prose fade-in">
+      <p>最適化ソリューションの開発を速くする、AMPLの活用方法を紹介したセミナーです。資料（PDF）もご覧いただけます。</p>
       <div class="video"><iframe src="https://www.youtube.com/embed/8hO-QA6hTog" title="最適化ソリューション開発を加速する数理最適化モデリングツールAMPL活用セミナー" allowfullscreen loading="lazy"></iframe></div>
-      <p><a href="https://drive.google.com/file/d/1LaskyVI9Cm-SDQdAEhT63hSHqIRO9mjb/view?usp=drive_link" target="_blank" rel="noopener">最適化ソリューション開発を加速する数理最適化モデリングツールAMPL活用セミナー.pdf</a></p>
+      <p><a href="https://drive.google.com/file/d/1LaskyVI9Cm-SDQdAEhT63hSHqIRO9mjb/view?usp=drive_link" target="_blank" rel="noopener">セミナー資料：最適化ソリューション開発を加速する数理最適化モデリングツールAMPL活用セミナー（PDF）</a></p>
     </div>
   </div>
 </section>
 
 <section class="sec" id="resources">
   <div class="wrap">
-    <div class="grid cols-2">
-      <div class="prose fade-in">
-        <h2>関連資料</h2>
-        <p>書籍（AMPL基礎）：<a href="{{root}}resources/news/ampl数理計画のためのモデリング言語/">『AMPL: 数理計画のためのモデリング言語』</a> <a href="https://www.amazon.co.jp/dp/B0HJMWWZ88" target="_blank" rel="noopener">AMAZONリンク</a></p>
-        <p><a href="https://note.com/moai_lab/n/ne58d2176ba3d" target="_blank" rel="noopener">数理最適化モデリングツールAMPL、Pyomo、JuMP、GAMSは何が違うのか ─ 論文のデータで比較</a></p>
-      </div>
+    <div class="grid cols-2 res-grid">
       <div class="prose fade-in">
         <h2>マニュアル</h2>
-        <p><a href="https://drive.google.com/file/d/1iQV4CAT7NMGuYB_4zmLAnpyK2_c29VgV/view?usp=sharing" target="_blank" rel="noopener"><strong>AMPL利用ガイドリンク</strong></a></p>
-        <p><a href="https://scmopt.github.io/ampl/" target="_blank" rel="noopener"><strong>AMPLの日本語のマニュアルリンク</strong></a></p>
-        <p><a href="https://portal.ampl.com/account/MOAI/" target="_blank" rel="noopener"><strong>AMPLポータル（日本国内専用）リンク</strong></a></p>
+        <p><a href="https://drive.google.com/file/d/1iQV4CAT7NMGuYB_4zmLAnpyK2_c29VgV/view?usp=sharing" target="_blank" rel="noopener"><strong>AMPL利用ガイド</strong></a></p>
+        <p><a href="https://scmopt.github.io/ampl/" target="_blank" rel="noopener"><strong>AMPL日本語マニュアル</strong></a></p>
+      </div>
+      <div class="prose fade-in">
+        <h2>関連書籍</h2>
+        <ul class="book-list">
+          <li><a href="{{root}}resources/news/ampl数理計画のためのモデリング言語/" target="_blank" rel="noopener">『AMPL: 数理計画のためのモデリング言語』</a><a class="buy" href="https://www.amazon.co.jp/dp/B0HJMWWZ88" target="_blank" rel="noopener">Amazon</a><span>AMPLの定番書の日本語版（基礎）</span></li>
+          <li><a href="{{root}}resources/news/数理最適化-人工知能-moai数理最適化ハンズオン/" target="_blank" rel="noopener">『数理最適化ハンズオン：AMPL + Python = amplpy』</a><a class="buy" href="https://www.amazon.co.jp/dp/B0HLRZSZ4K" target="_blank" rel="noopener">Amazon</a><span>約50の実問題をAMPLとPythonで解く実践書（応用）</span></li>
+          <li><a href="https://www.kindaikagaku.co.jp/book_list/detail/9784764961715/" target="_blank" rel="noopener">『もっとあたらしい数理最適化：AMPLとPython言語で解く』</a><span>久保幹雄・村松正和・J. P. ペドロソ 著（近代科学社）</span></li>
+        </ul>
       </div>
     </div>
   </div>
@@ -264,26 +250,56 @@
   <div class="wrap">
     <div class="sec-head fade-in">
       <h2>無料トライアル</h2>
+      <p class="lead">目的に合わせて、次の3つの方法でAMPLをお試しいただけます。</p>
     </div>
-    <div class="split wide-text top fade-in">
-      <div class="prose">
+    <div class="grid cols-3 trial-cards">
+      <div class="card accent fade-in">
+        <h3>商用版の無料トライアル</h3>
+        <p class="trial-meta">期間：1か月</p>
+        <p>AMPLと各種ソルバーを、商用版と同じ機能でお試しいただけます。ライセンスは、MOAI Labが発行します。</p>
+        <a class="more" href="{{root}}about/contact-us/" target="_blank" rel="noopener">お問い合わせフォームから申し込む</a>
+      </div>
+      <div class="card fade-in">
+        <h3>無償デモ版</h3>
+        <p class="trial-meta">変数の数に制限あり</p>
+        <p>小さな問題で、AMPLの書き方や使い勝手を確かめられます。</p>
+        <a class="more" href="https://portal.ampl.com/account/MOAI/" target="_blank" rel="noopener">AMPLポータル（日本国内専用）からダウンロード</a>
+      </div>
+      <div class="card fade-in">
+        <h3>アカデミック版</h3>
+        <p class="trial-meta">大学・研究機関向け</p>
+        <p>無料版は、オンライン認証のみです。利用時にインターネット接続が必要です。オフライン認証をご希望の場合は、有料版をご検討ください。</p>
+        <a class="more" href="https://ampl.com/start-free-now/" target="_blank" rel="noopener">AMPL米国本社のサイトから申し込む</a>
+      </div>
+    </div>
+    <div class="portal-alert portal-row mt-m fade-in">
+      <div class="portal-text">
+      <p class="portal-alert-title">AMPLポータルは、日本国内専用と米国の2つがあります</p>
+      <ul>
+        <li><strong>商用ライセンス</strong>：日本国内専用ポータルに登録しないと、ライセンスの確認や管理ができません。</li>
+        <li><strong>AMPL Community Edition・無償アカデミックライセンス</strong>：<a href="https://ampl.com/start-free-now/" target="_blank" rel="noopener">米国ポータル</a>からのみ申込可。</li>
+      </ul>
+      </div>
+      <div class="portal-cta">
+        <a class="btn" href="https://portal.ampl.com/account/MOAI/" target="_blank" rel="noopener">AMPLポータル（日本国内専用）</a>
+        <span class="portal-url">https://portal.ampl.com/account/MOAI/</span>
+        <span class="portal-check">URLの末尾が「MOAI/」になっているかご確認ください</span>
+      </div>
+    </div>
+    <div class="split wide-text top mt-l fade-in">
+      <div class="prose trial-notes">
+        <h3>ご注意</h3>
         <ul>
-          <li>AMPLおよび各種ソルバーの商用版の無料トライアル（１ヶ月）をご用意しておりますので、ぜひお試しください。ライセンス発行は、以下のお問い合わせフォームより受け付けております。</li>
-          <li>変数制限ありの無償デモ版は<a href="https://portal.ampl.com/account/MOAI/" target="_blank" rel="noopener"><strong>AMPLポータル（日本国内専用）</strong></a>よりダウンロードすることが可能です。</li>
-          <li>他にアカデミック版の提供も行っております。ライセンス詳細は<a href="https://drive.google.com/file/d/1iQV4CAT7NMGuYB_4zmLAnpyK2_c29VgV/view?usp=sharing" target="_blank" rel="noopener"><strong>AMPL利用ガイド</strong></a>をご確認ください。</li>
+          <li>「<a href="https://drive.google.com/file/d/1oDyojR8PbdaCEZPGIN9B8xlubXABlkgl/view?usp=drive_link" target="_blank" rel="noopener">AMPL利用規約およびエンドユーザーライセンス契約</a>」には、連携する商用ソルバー（Gurobi、CPLEX、Xpressなど）の使用条件も含まれます。<strong>ご利用の時点で、最新の規約に同意いただいたものとみなします。</strong></li>
+          <li>日本国内からのライセンスのお問い合わせ・発行・ご購入は、総代理店のMOAI Labが対応します。</li>
+          <li>無償版のライセンスは、オンライン認証のため、インターネットに接続した環境でのみ使えます。</li>
         </ul>
-        <p class="note">*日本国内からのAMPLおよび最適化ソルバーのライセンスに関するお問い合わせ、ライセンス発行、購入等は、総代理店である当社にて対応しております。</p>
-        <p class="note">ただし、AMPL Community Edition（商用利用不可）及び無償版アカデミックライセンスについては、<a href="https://ampl.com/" target="_blank" rel="noopener">AMPL米国本社</a>のポータルからのみライセンスが発行されます。ご利用の際は<a href="https://ampl.com/" target="_blank" rel="noopener">AMPL米国本社</a>のサイトから直接ライセンスを取得してください。</p>
-        <p class="note">*各種無償版ライセンスは動的認証を行っているため、ネットワークが接続されている環境でのみご利用可能です。</p>
-        <p class="note">*「AMPL利用規約およびエンドユーザライセンス契約」には、AMPLと連携可能な各種商用ソルバー（Gurobi、CPLEX、Xpress 等）に関する使用条件も含まれます。</p>
-        <p class="note">*商品やサービスをご利用いただくことにより、お客様は、最新の利用規約の内容に同意されたものとみなされます。</p>
-        <p><a href="https://drive.google.com/file/d/1oDyojR8PbdaCEZPGIN9B8xlubXABlkgl/view?usp=drive_link" target="_blank" rel="noopener">AMPL 利用規約およびエンドユーザーライセンス契約</a></p>
       </div>
       <div class="video"><iframe src="https://www.youtube.com/embed/zO1PYsnUqgs" title="AMPLの紹介動画" allowfullscreen loading="lazy"></iframe></div>
     </div>
     <div class="actions center mt-l">
-      <a class="btn" href="{{root}}about/contact-us/">無料トライアル・相談・価格問い合わせ</a>
-      <a class="btn ghost" href="https://portal.ampl.com/account/MOAI/" target="_blank" rel="noopener">AMPLポータル（日本国内専用）</a>
+      <a class="btn" href="{{root}}about/contact-us/" target="_blank" rel="noopener">ご相談・価格のお問い合わせ</a>
     </div>
+    <p class="page-disclaimer">※ このページの内容と<a href="https://ampl.com/" target="_blank" rel="noopener">AMPL公式サイト</a>の内容が異なる場合は、公式サイトの情報が正しいものとします。</p>
   </div>
 </section>

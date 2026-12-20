@@ -6,7 +6,7 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQR3HR222G"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZQR3HR222G');</script>
   <title>よくある質問（FAQ） | MOAI Lab</title>
-  <meta name="description" content="MOAI Labへのよくあるご質問です。MOAI（数理最適化と人工知能の融合技術）とは何か、SCMLとは何か、最適化に用いる手法や計算機、需要予測におすすめの機械学習手法について、参考ブログ記事とあわせてお答えします。">
+  <meta name="description" content="MOAI Labへのよくあるご質問です。MOAIとは何か、対応できる業種・課題、導入の流れや費用、データの取り扱い、AGI4OPT・AMPL・MOAI Platformなどの製品、最適化や需要予測の手法についてお答えします。">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://www.moai-lab.jp/resources/faqs/">
   <meta property="og:type" content="article">
@@ -14,12 +14,12 @@
   <meta property="og:locale" content="ja_JP">
   <meta property="og:url" content="https://www.moai-lab.jp/resources/faqs/">
   <meta property="og:title" content="よくある質問（FAQ） | MOAI Lab">
-  <meta property="og:description" content="MOAI Labへのよくあるご質問です。MOAI（数理最適化と人工知能の融合技術）とは何か、SCMLとは何か、最適化に用いる手法や計算機、需要予測におすすめの機械学習手法について、参考ブログ記事とあわせてお答えします。">
-  <meta property="og:image" content="https://www.moai-lab.jp/assets/img/og-image.jpg">
+  <meta property="og:description" content="MOAI Labへのよくあるご質問です。MOAIとは何か、対応できる業種・課題、導入の流れや費用、データの取り扱い、AGI4OPT・AMPL・MOAI Platformなどの製品、最適化や需要予測の手法についてお答えします。">
+  <meta property="og:image" content="https://www.moai-lab.jp/assets/img/og-image-v2.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="MOAI Lab">
-  <meta name="twitter:image" content="https://www.moai-lab.jp/assets/img/og-image.jpg">
+  <meta name="twitter:image" content="https://www.moai-lab.jp/assets/img/og-image-v2.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0a0e1a">
   <link rel="icon" href="../../assets/img/moai-logo.png">
@@ -41,7 +41,7 @@
       <button class="nav-toggle" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
       <nav class="site-nav" id="site-nav" aria-label="メニュー">
         <a href="../../">Home</a>
-        <div class="nav-item"><button type="button" aria-expanded="false">Solutions</button><div class="nav-drop"><a href="../../solutions/">ソリューション一覧</a><a href="../../solutions/supply-chain-design-solution/">Supply Chain最適化</a><a href="../../solutions/forecasting-inventory-solution/">需要予測と在庫最適化</a><a href="../../solutions/manufacturing-solution/">生産／製造最適化</a><a href="../../solutions/distribution-solution/">輸送／配送最適化</a><a href="../../solutions/workforce-planning-solution/">人員配置最適化</a><a href="../../solutions/energy-solution/">エネルギー最適化</a><a href="../../solutions/humanitarian_logistics/">防災計画最適化</a></div></div>
+        <div class="nav-item"><button type="button" aria-expanded="false">Solutions</button><div class="nav-drop"><a href="../../solutions/supply-chain-design-solution/">サプライチェーン設計</a><a href="../../solutions/forecasting-inventory-solution/">需要予測・在庫最適化</a><a href="../../solutions/manufacturing-solution/">生産計画・スケジューリング</a><a href="../../solutions/distribution-solution/">配送・輸送計画</a><a href="../../solutions/workforce-planning-solution/">シフト・人員配置</a><a href="../../solutions/energy-solution/">電力・エネルギー</a><a href="../../solutions/humanitarian_logistics/">防災計画</a></div></div>
         <div class="nav-item"><button type="button" aria-expanded="false">Products</button><div class="nav-drop"><a href="../../products/moai-platform/">MOAI Platform</a><a href="https://saas.moai-lab.jp/" target="_blank" rel="noopener">MOAI SaaS</a><a href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPT</a><a href="../../products/ampl/">AMPL</a></div></div>
         <a href="../../seminar/">セミナー</a>
         <a href="../../demo/">デモ</a>
@@ -55,43 +55,116 @@
   <main id="main">
 <section class="page-hero">
   <div class="wrap">
-    <ol class="crumbs"><li><a href="../../">Home</a></li><li>Resources</li><li>FAQs</li></ol>
-    <h1>FAQs</h1>
+    <ol class="crumbs"><li><a href="../../" target="_blank" rel="noopener">Home</a></li><li>Resources</li><li>FAQs</li></ol>
+    <h1>よくある質問</h1>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
+    <nav class="faq-nav fade-in">
+      <a href="#faq-1">MOAI Labと技術について</a>
+      <a href="#faq-2">導入・費用について</a>
+      <a href="#faq-3">製品について</a>
+      <a href="#faq-4">最適化・予測の手法について</a>
+    </nav>
+    <h2 class="faq-group fade-in" id="faq-1">MOAI Labと技術について</h2>
     <div class="faq center fade-in">
       <details open>
         <summary>MOAIとは何ですか？</summary>
         <div class="answer">
-          <p>MOAIとは（数理）最適化（Mathematical Optimizatoin）と人工知能（Artificial Intelligence）を融合した技術です。詳しくは下記のブログ記事をご覧ください。</p>
-          <p><a href="https://note.com/moai_lab/n/nb28898e99919" target="_blank" rel="noopener">機械学習と数理最適化の融合のご紹介</a></p>
-          <p><a href="https://note.com/moai_lab/n/n0bcbea2d64ef" target="_blank" rel="noopener">MOAIサプライチェーン最適化ソリューションのご紹介</a></p>
-          <p><a href="https://note.com/moai_lab/n/na58244966c65" target="_blank" rel="noopener">MOAI技術の有効性を実証する実務的な実験例</a></p>
+          <p>MOAIは、数理最適化やメタヒューリスティクスなどの最適化技術（Mathematical Optimization）と、人工知能（Artificial Intelligence）を融合した技術です。AIの予測をもとに最適な計画を立てるだけでなく、大規模で複雑な問題を短時間で解いたり、AIエージェントによって専門知識がなくても最適化を使えるようにしたりします。</p>
+          <p>詳しくは<a href="../../resources/technology-intro/" target="_blank" rel="noopener">技術紹介</a>をご覧ください。</p>
         </div>
       </details>
       <details>
-        <summary>SCMLとは何ですか？</summary>
+        <summary>どのような業種・課題に対応していますか？</summary>
         <div class="answer">
-          <p>SCML (Supply Chain Modeling Language) は，弊社CTOの久保が提案したサプライチェーンを統一的に記述するための言語です。実際には、Pythonのクラスとして提供され、クラスのインスタンスを組み合わせることによってさまざまなサプライチェーンのモデルを記述できます。</p>
+          <p>生産・製造、輸送・配送、需要予測と在庫、サプライチェーン設計、人員配置、エネルギー、防災計画など、計画や資源の配分を決める業務に幅広く対応しています。業種ごとの例は<a href="../../#solutions" target="_blank" rel="noopener">ソリューション</a>をご覧ください。ここにない課題も、お気軽にご相談ください。</p>
         </div>
       </details>
       <details>
-        <summary>どのような手法／計算機を用いて最適化を行うのが良いのですか？</summary>
+        <summary>どんな企業でも利用できますか？</summary>
         <div class="answer">
-          <p>ケースバイケースです。是非一度ご相談ください。</p>
-          <p>参考ブログ記事：<a href="https://note.com/moai_lab/n/nf9b5fb55753f?magazine_key=m223e820cda16" target="_blank" rel="noopener">MOAIで推奨される計算機のスペック</a></p>
+          <p>はい。中堅・中小企業から大手企業まで、業種・規模を問わずご支援しています。小さな検証から始めて、効果を確かめながら広げていくこともできます。</p>
+        </div>
+      </details>
+    </div>
+    <h2 class="faq-group fade-in" id="faq-2">導入・費用について</h2>
+    <div class="faq center fade-in">
+      <details>
+        <summary>導入までの流れを教えてください。</summary>
+        <div class="answer">
+          <p>まずは無料相談で、課題や現在の業務、お持ちのデータをお聞きします。そのうえで、短期間の検証（PoC）で効果を数字で確かめ、システムの導入・運用へと進みます。導入後も、条件の変化に合わせて改善を続けます。</p>
+          <p>AMPLなど無料トライアルのあるソフトウェアは、まずご自身でお試しいただくこともできます。お試しの方法は<a href="../../demo/" target="_blank" rel="noopener">デモ・お試し</a>をご覧ください。</p>
         </div>
       </details>
       <details>
-        <summary>需要予測のためには，どのような機械学習手法がおすすめですか？</summary>
+        <summary>効果を短期間で確かめることはできますか？</summary>
         <div class="answer">
-          <p>ケースバイケースです。AutoMLとAutoOptを推奨しています。</p>
-          <p>参考ブログ記事：<a href="https://note.com/moai_lab/n/n01b90537e853?magazine_key=m223e820cda16" target="_blank" rel="noopener">時系列基盤モデルについての正しい解説</a></p>
+          <p><a href="../../resources/news/moai_bootcamp/" target="_blank" rel="noopener">MOAI Bootcamp</a>では、お客様の実際の課題を題材に、3日間でプロトタイプを作って効果を検証します。本格的な投資の前に、コストや利益への効果を数字で確認できます。</p>
         </div>
       </details>
+      <details>
+        <summary>費用はどのくらいかかりますか？</summary>
+        <div class="answer">
+          <p>課題の大きさや提供方法（クラウド、API、オンプレミス）によって異なります。企業規模や目的に合わせてプランをご提案しますので、<a href="../../about/contact-us/" target="_blank" rel="noopener">お問い合わせ</a>ください。</p>
+        </div>
+      </details>
+      <details>
+        <summary>自社のシステムに組み込んだり、オンプレミスで使ったりできますか？</summary>
+        <div class="answer">
+          <p>はい。クラウドでのご利用のほか、API連携による自社システムへの組み込みや、オンプレミスでの導入にも対応しています。</p>
+        </div>
+      </details>
+      <details>
+        <summary>データの取り扱いやセキュリティは大丈夫ですか？</summary>
+        <div class="answer">
+          <p>はい、ご安心ください。MOAI Labのサービスは、セキュリティ対策の整ったクラウド環境で提供しています。</p>
+          <p>クラウドでのご利用のほか、お使いのAIから利用する方法や、データを社外に出さずにお客様の環境で運用する方法など、複数のプランをご用意しています。お客様のセキュリティ要件や運用方針を伺い、最適な構成をご提案します。</p>
+          <p>お預かりするデータは、<a href="../../about/security-policy/" target="_blank" rel="noopener">情報セキュリティーポリシー</a>と<a href="../../about/privacy-policy/" target="_blank" rel="noopener">プライバシーポリシー</a>に沿って適切に管理します。</p>
+        </div>
+      </details>
+    </div>
+    <h2 class="faq-group fade-in" id="faq-3">製品について</h2>
+    <div class="faq center fade-in">
+      <details>
+        <summary>AGI4OPTとは何ですか？</summary>
+        <div class="answer">
+          <p>ChatGPTやClaudeなどの汎用AIに、数理最適化の専門知識をアドオンとして追加するAIサービスです。課題とデータを渡すだけで、分析から解決案の計算・検証、ダッシュボードや業務アプリの作成までを支援します。サプライチェーンに特化した「AGI4SCM」もあります。詳しくは<a href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPTのサイト</a>をご覧ください。</p>
+        </div>
+      </details>
+      <details>
+        <summary>AMPLを試すことはできますか？</summary>
+        <div class="answer">
+          <p>商用版と同じ機能で1か月お試しいただける無料トライアル、変数の数に制限のある無償デモ版、アカデミック版があります。詳しくは<a href="../../products/ampl/#trial" target="_blank" rel="noopener">AMPLのページ</a>をご覧ください。MOAI Labは、AMPLの日本国内総代理店です。</p>
+        </div>
+      </details>
+      <details>
+        <summary>MOAI Platformには何が含まれていますか？</summary>
+        <div class="answer">
+          <p>最適化ソルバーやアルゴリズムを300以上搭載した、意思決定モデルづくりのためのコアモジュールです。ソルバー単体でのご購入もできます。詳しくは<a href="../../products/moai-platform/" target="_blank" rel="noopener">MOAI Platformのページ</a>をご覧ください。</p>
+        </div>
+      </details>
+    </div>
+    <h2 class="faq-group fade-in" id="faq-4">最適化・予測の手法について</h2>
+    <div class="faq center fade-in">
+      <details>
+        <summary>どのような手法や計算機で最適化を行うのが良いですか？</summary>
+        <div class="answer">
+          <p>問題の構造や規模、データによって異なります。数理最適化、メタヒューリスティクス、機械学習などから、問題に合った手法を選びます。ぜひ一度ご相談ください。</p>
+        </div>
+      </details>
+      <details>
+        <summary>需要予測には、どのような手法がおすすめですか？</summary>
+        <div class="answer">
+          <p>万能な予測モデルはなく、データと業務によって適した手法が変わります。統計モデルから機械学習、AutoML、時系列基盤モデルまでを比較して、問題に応じて使い分けることをおすすめしています。</p>
+        </div>
+      </details>
+    </div>
+    <div class="cta-band mt-l fade-in">
+      <p>ここにないご質問も、お気軽にお問い合わせください。</p>
+      <div class="actions center"><a class="btn" href="../../about/contact-us/" target="_blank" rel="noopener">お問い合わせ</a></div>
     </div>
   </div>
 </section>
@@ -101,9 +174,9 @@
     <div class="wrap foot-main">
       <div class="foot-brand">
         <a class="brand" href="../../"><img src="../../assets/img/moai-logo.png" alt="" width="39" height="34"><span class="mark">MOAI Lab</span></a>
-        <p>数理最適化（MO）とAIを融合した「MOAI Technology」で、ビジネスの意思決定を最適化します。</p>
+        <p>数理最適化とAIで、予測や分析だけでは終わらない最適な計画を導き、企業の意思決定の最適化・自動化を支援します。</p>
       </div>
-      <div><h2>Solutions</h2><ul><li><a href="../../solutions/">ソリューション一覧</a></li><li><a href="../../solutions/supply-chain-design-solution/">Supply Chain最適化</a></li><li><a href="../../solutions/forecasting-inventory-solution/">需要予測と在庫最適化</a></li><li><a href="../../solutions/manufacturing-solution/">生産／製造最適化</a></li><li><a href="../../solutions/distribution-solution/">輸送／配送最適化</a></li><li><a href="../../solutions/workforce-planning-solution/">人員配置最適化</a></li><li><a href="../../solutions/energy-solution/">エネルギー最適化</a></li><li><a href="../../solutions/humanitarian_logistics/">防災計画最適化</a></li></ul></div><div><h2>Products</h2><ul><li><a href="../../products/moai-platform/">MOAI Platform</a></li><li><a href="https://saas.moai-lab.jp/" target="_blank" rel="noopener">MOAI SaaS</a></li><li><a href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPT</a></li><li><a href="../../products/ampl/">AMPL</a></li></ul></div><div><h2>Resources</h2><ul><li><a href="../../resources/news/">News</a></li><li><a href="../../resources/technology-intro/">技術紹介</a></li><li><a href="../../resources/blog/">ブログ</a></li><li><a href="../../resources/faqs/">FAQs</a></li></ul></div><div><h2>About</h2><ul><li><a href="../../about/about-us/">企業情報</a></li><li><a href="../../about/contact-us/">お問い合わせ</a></li><li><a href="../../about/service_pamphlet_download/">資料ダウンロード</a></li><li><a href="../../about/eula/">商品・サービス利用規約</a></li></ul></div><div><h2>Menu</h2><ul><li><a href="../../">Home</a></li><li><a href="../../seminar/">セミナー</a></li><li><a href="../../demo/">デモ</a></li><li><a href="../../about/mailinglist/">メーリングリスト</a></li><li><a href="../../en/">English</a></li></ul></div><div><h2>Follow</h2><ul><li><a href="https://www.youtube.com/@MOAI_Lab/featured" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://note.com/moai_lab" target="_blank" rel="noopener">note</a></li><li><a href="https://www.linkedin.com/company/moai-lab/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://x.com/mickeykubo" target="_blank" rel="noopener">X</a></li><li><a href="https://www.facebook.com/people/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%EF%BC%AD%EF%BC%AF%EF%BC%A1%EF%BC%A9%EF%BC%AC%EF%BD%81%EF%BD%82/61571785883755/" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+      <div><h2>Solutions</h2><ul><li><a href="../../solutions/supply-chain-design-solution/">サプライチェーン設計</a></li><li><a href="../../solutions/forecasting-inventory-solution/">需要予測・在庫最適化</a></li><li><a href="../../solutions/manufacturing-solution/">生産計画・スケジューリング</a></li><li><a href="../../solutions/distribution-solution/">配送・輸送計画</a></li><li><a href="../../solutions/workforce-planning-solution/">シフト・人員配置</a></li><li><a href="../../solutions/energy-solution/">電力・エネルギー</a></li><li><a href="../../solutions/humanitarian_logistics/">防災計画</a></li></ul></div><div><h2>Products</h2><ul><li><a href="../../products/moai-platform/">MOAI Platform</a></li><li><a href="https://saas.moai-lab.jp/" target="_blank" rel="noopener">MOAI SaaS</a></li><li><a href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPT</a></li><li><a href="../../products/ampl/">AMPL</a></li></ul></div><div><h2>Resources</h2><ul><li><a href="../../resources/news/">News</a></li><li><a href="../../resources/technology-intro/">技術紹介</a></li><li><a href="../../resources/blog/">ブログ</a></li><li><a href="../../resources/faqs/">FAQs</a></li></ul></div><div><h2>About</h2><ul><li><a href="../../about/about-us/">企業情報</a></li><li><a href="../../about/contact-us/">お問い合わせ</a></li><li><a href="../../about/service_pamphlet_download/">資料ダウンロード</a></li><li><a href="../../about/eula/">商品・サービス利用規約</a></li></ul></div><div><h2>Menu</h2><ul><li><a href="../../">Home</a></li><li><a href="../../seminar/">セミナー</a></li><li><a href="../../demo/">デモ</a></li><li><a href="../../about/mailinglist/">メーリングリスト</a></li><li><a href="../../en/">English</a></li></ul></div><div><h2>Follow</h2><ul><li><a href="https://www.youtube.com/@MOAI_Lab/featured" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://note.com/moai_lab" target="_blank" rel="noopener">note</a></li><li><a href="https://www.linkedin.com/company/moai-lab/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://x.com/mickeykubo" target="_blank" rel="noopener">X</a></li><li><a href="https://www.facebook.com/people/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%EF%BC%AD%EF%BC%AF%EF%BC%A1%EF%BC%A9%EF%BC%AC%EF%BD%81%EF%BD%82/61571785883755/" target="_blank" rel="noopener">Facebook</a></li></ul></div>
     </div>
     <div class="wrap foot-bottom">
       <span>© MOAI Lab Inc. 2024-2026</span>
