@@ -893,3 +893,6 @@ main h2, main h3, .sec-head.center .lead, .cta-band p, .mini-cta p, .hero .lead 
 .sol-steps b { font-size: 1.05rem; }
 .sol-steps span { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.7; }
 @media (max-width: 860px) { .sol-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* 数字カード：説明文を語の途中で折り返さない */
+.stat span .w { display: inline-block; margin-top: 0; white-space: nowrap; }

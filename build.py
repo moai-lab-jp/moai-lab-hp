@@ -79,6 +79,7 @@ NAV = {
         ("Solutions", [
             ("サプライチェーン設計", "solutions/supply-chain-design-solution/"),
             ("需要予測・在庫最適化", "solutions/forecasting-inventory-solution/"),
+            ("小売・流通", "solutions/retail-solution/"),
             ("生産計画・スケジューリング", "solutions/manufacturing-solution/"),
             ("配送・輸送計画", "solutions/distribution-solution/"),
             ("シフト・人員配置", "solutions/workforce-planning-solution/"),
