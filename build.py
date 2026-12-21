@@ -77,6 +77,7 @@ NAV = {
     "ja": [
         ("Home", ""),
         ("Solutions", [
+            ("業種から探す", "#solutions"),
             ("物流ネットワーク最適化", "solutions/supply-chain-design-solution/"),
             ("需要予測・在庫最適化", "solutions/forecasting-inventory-solution/"),
             ("価格・発注最適化", "solutions/retail-solution/"),
@@ -110,6 +111,7 @@ NAV = {
     "en": [
         ("Home", "en/"),
         ("Solutions", [
+            ("Find by industry", "en/#solutions"),
             ("Logistics Network Optimization", "en/solutions/supply-chain-design-solution/"),
             ("Demand Forecasting & Inventory", "en/solutions/forecasting-inventory-solution/"),
             ("Pricing & Ordering Optimization", "en/solutions/retail-solution/"),

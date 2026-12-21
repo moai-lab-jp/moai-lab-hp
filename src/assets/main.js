@@ -98,3 +98,11 @@
     });
   });
 })();
+
+// メニュー内のページ内リンク（例：業種から探す）を押したら、モバイルメニューとドロップダウンを閉じる
+document.querySelectorAll('.site-head a[href*="#"]').forEach(function (a) {
+  a.addEventListener('click', function () {
+    document.documentElement.classList.remove('nav-open');
+    document.querySelectorAll('.nav-item.open').forEach(function (item) { item.classList.remove('open'); });
+  });
+});
