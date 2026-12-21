@@ -1,0 +1,206 @@
+<!-- {"title": "MOAI Platform — The Foundation of Optimization Solvers and Modeling Modules", "description": "MOAI Platform is the optimization technology foundation behind AGI4OPT and MOAI SaaS. It includes in-house scheduling, vehicle routing and constraint optimization solvers, modeling support modules and commercial mathematical optimization solvers, and some solvers can be purchased on their own. See also performance on public benchmarks.", "nav": "products"} -->
+<section class="page-hero">
+  <div class="wrap">
+    <ol class="crumbs"><li><a href="{{root}}en/" target="_blank" rel="noopener">Home</a></li><li>Products</li><li>MOAI Platform</li></ol>
+    <h1>MOAI Platform</h1>
+    <p class="lead">The foundation of optimization solvers and modeling modules behind <a href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPT</a> and <a href="https://saas.moai-lab.jp/" target="_blank" rel="noopener">MOAI SaaS</a>.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="prose wide fade-in">
+      <p>MOAI Platform is the optimization technology foundation behind <a href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPT</a> and <a href="https://saas.moai-lab.jp/" target="_blank" rel="noopener">MOAI SaaS</a>. With more than 300 solvers and algorithms and modeling support modules, it lets you choose among mathematical optimization, constraint optimization, metaheuristics, reinforcement learning and our own MOAI technology (machine learning × optimization). Some solvers can also be purchased on their own.</p>
+    </div>
+    <div class="grid cols-3">
+      <div class="card accent fade-in">
+        <p class="kicker">How to use it 1</p>
+        <h3>Through <a href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPT</a></h3>
+        <p>AI agents choose the solvers and modules that fit the problem and handle everything from building the model to solving it and verifying the results. Comparing multiple solution methods is easy, too.</p>
+      </div>
+      <div class="card accent fade-in">
+        <p class="kicker">How to use it 2</p>
+        <h3>In <a href="https://saas.moai-lab.jp/" target="_blank" rel="noopener">MOAI SaaS</a></h3>
+        <p>It runs as the computation engine of business applications for demand forecasting, inventory, production, delivery, shift scheduling and more. Applications are customized to your operations.</p>
+      </div>
+      <div class="card accent fade-in">
+        <p class="kicker">How to use it 3</p>
+        <h3>As stand-alone solvers</h3>
+        <p>The scheduling optimization solver and the constraint optimization solver can be purchased on their own. Embed them in your own systems and applications.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="solvers">
+  <div class="wrap">
+    <div class="sec-head full fade-in">
+      <h2>Solvers and Modules</h2>
+      <p class="lead">MOAI Platform includes in-house solvers and modules and also works with world-class commercial solvers.</p>
+    </div>
+    <div class="grid cols-2">
+      <div class="card fade-in">
+        <h3>Solvers via AMPL</h3>
+        <p>Mixed-integer optimization solvers (Gurobi, CPLEX, Xpress, COPT and others) and nonlinear optimization solvers (Knitro, CONOPT, SNOPT, MINOS, BARON and others) are provided together with the <a href="{{root}}en/products/ampl/" target="_blank" rel="noopener">AMPL</a> modeling language. Open-source solvers such as HiGHS and CBC are also supported.</p>
+        <p><a class="more" href="{{root}}en/products/ampl/" target="_blank" rel="noopener">More about AMPL and supported solvers</a></p>
+      </div>
+      <div class="card accent fade-in">
+        <h3>Combinatorial optimization solvers</h3>
+        <p>The scheduling optimization solver and the constraint optimization solver can be purchased on their own, and free trials are available. Please feel free to contact us about license types and pricing.</p>
+        <p><a class="more" href="{{root}}en/about/contact-us/" target="_blank" rel="noopener">Contact us</a></p>
+      </div>
+    </div>
+    <div class="bench-head fade-in">
+      <h3>Benchmark Results</h3>
+      <p>MOAI Platform includes multiple solvers and algorithms for each type of problem, such as scheduling, vehicle routing, constraint optimization and mixed-integer optimization. Each is a highly practical algorithm chosen from those that achieved the best or top results on benchmark problems.</p>
+      <p>Every solver and algorithm has its strengths and weaknesses. With <a href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPT</a>, choosing the right solver for a problem and comparing solvers can be done automatically.</p>
+      <p>Below are public benchmark results for some of the solvers. Each shows the performance of a single solver; for some problems, combining it with other solvers yields even better solutions.</p>
+      <p class="bench-link">Related article (in Japanese): <a href="https://note.com/moai_lab/n/n50261c7a8043" target="_blank" rel="noopener">Bridging theory and practice</a> (from implementing the best methods in the literature to validating them on benchmarks)</p>
+    </div>
+    <div class="grid bench-stack">
+      <div class="fade-in">
+        <h3 class="bench-title">Scheduling optimization solver</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Benchmark</th><th>Size</th><th>Time limit / average gap to best known</th></tr></thead>
+            <tbody>
+              <tr><td>RCPSPmax (387 instances)</td><td>Up to 1,000 jobs, 5 resource types</td><td><strong>100 s / 6% or less</strong></td></tr>
+              <tr><td>MRCPSP (270 instances)</td><td>100 jobs, multiple modes</td><td><strong>200 s / 6%</strong></td></tr>
+              <tr><td>Large problems (152 instances)</td><td>Up to 2,000 jobs</td><td><strong>300 s / 8%</strong></td></tr>
+              <tr><td>Job shop (JSP)</td><td>100,000 jobs</td><td><strong>Solvable</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="bench-link"><a class="more" href="https://www.youtube.com/watch?v=a0nC6H8lx-o" target="_blank" rel="noopener">Video: solving a 10,000-job scheduling optimization problem</a></p>
+        <p class="bench-link">Related article (in Japanese): <a href="https://note.com/moai_lab/n/n47ec7e6c364a" target="_blank" rel="noopener">A comparison of scheduling solvers</a></p>
+      </div>
+      <div class="fade-in">
+        <h3 class="bench-title">Vehicle routing optimization solver</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Benchmark</th><th>Size</th><th>Computation time / gap to best known</th></tr></thead>
+            <tbody>
+              <tr><td>Public benchmarks</td><td>Up to 1,000 locations</td><td><strong>Within seconds, mean and median both about 3% or less</strong> (worst case about 10% or less)</td></tr>
+              <tr><td>VRPTW (Solomon)</td><td>100 locations</td><td><strong>Median 484 ms / +1.2%</strong></td></tr>
+              <tr><td>PDPTW (Li &amp; Lim)</td><td>100 locations</td><td><strong>Median 130 ms / +0.1%</strong></td></tr>
+              <tr><td>Large problems</td><td>About 10,000 locations</td><td><strong>Solvable</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <div class="mt-l fade-in">
+      <div class="prose wide">
+        <h3>Faster Solving with MOAI Technology</h3>
+        <p>Combined with MOAI technology, which uses machine learning on data from previously solved problems, problems can be solved even faster. On a 275-location vehicle routing problem, a high-performance routing solver took 50,000 iterations and 800 seconds, while MOAI technology, using 40 past problems, found a solution in 10 iterations and under one second.</p>
+        <p class="note">* Applying MOAI technology requires data from past problems.</p>
+        <p class="bench-link">Related articles (in Japanese): <a href="https://note.com/moai_lab/n/na58244966c65" target="_blank" rel="noopener">Speed-up with MOAI technology</a> / <a href="https://note.com/moai_lab/n/nb28898e99919" target="_blank" rel="noopener">Fusing machine learning and mathematical optimization</a></p>
+      </div>
+      <figure class="figure plain bench-fig">
+        <img src="{{root}}assets/img/platform-vrp-moai-benchmark.webp" width="1240" height="495" alt="For a 275-location vehicle routing problem, the search progress of a high-performance routing solver (objective value versus iterations) and the resulting delivery routes" loading="lazy">
+        <figcaption>Example: a 275-location vehicle routing problem (left: search progress of a high-performance routing solver; right: resulting delivery routes)</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="modules">
+  <div class="wrap">
+    <div class="sec-head full fade-in">
+      <h2>Optimization Modules</h2>
+      <p class="lead">MOAI Platform contains optimization modules for each field. In practice, you can use them through <a href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPT</a>.</p>
+    </div>
+    <div class="grid cols-2 module-cards">
+      <div class="card accent fade-in">
+        <h3>Supply chain optimization</h3>
+        <p>Combines analysis, forecasting and optimization across demand forecasting, inventory, logistics networks, delivery, production and disruption risk. Handles everything from individual challenges to integrated optimization from procurement to sales.</p>
+        <ul>
+          <li>Demand forecasting, inventory classification and inventory optimization</li>
+          <li>Ordering policy and safety stock placement optimization</li>
+          <li>Logistics network and trunk-line network optimization</li>
+          <li>Production planning, lot sizing and production scheduling optimization</li>
+          <li>Transportation and delivery planning optimization</li>
+          <li>Disruption risk analysis and optimization</li>
+          <li>Revenue optimization (dynamic pricing)</li>
+        </ul>
+        <p><a class="more" href="{{root}}en/solutions/supply-chain-design-solution/" target="_blank" rel="noopener">Logistics network optimization</a></p>
+      </div>
+      <div class="card accent fade-in">
+        <h3>Shift scheduling and staffing optimization</h3>
+        <p>Builds workforce plans that account for real-world constraints such as employee preferences and required headcount by time slot, task and skill. Handles large problems.</p>
+        <ul>
+          <li>Daily shift and roster optimization</li>
+          <li>Task assignment optimization (assigning work by time slot)</li>
+          <li>Multi-site staffing optimization</li>
+          <li>Staffing optimization with travel (field maintenance, home care, etc.)</li>
+          <li>Staffing optimization with resources (operating rooms, training, classrooms, etc.)</li>
+          <li>Crew planning optimization</li>
+        </ul>
+        <p><a class="more" href="{{root}}en/solutions/workforce-planning-solution/" target="_blank" rel="noopener">Shift scheduling and staffing optimization</a></p>
+      </div>
+      <div class="card accent fade-in">
+        <h3>Power and energy optimization</h3>
+        <p>Responding to the growth of renewable energy, it combines forecasting of demand and uncertainty with optimization. Handles large problems.</p>
+        <ul>
+          <li>Security-constrained unit commitment optimization</li>
+          <li>Electricity market trading optimization</li>
+          <li>Optimal power flow (AC/DC)</li>
+        </ul>
+        <p><a class="more" href="{{root}}en/solutions/energy-solution/" target="_blank" rel="noopener">Power and energy optimization</a></p>
+      </div>
+      <div class="card accent fade-in">
+        <h3>Disaster preparedness planning optimization</h3>
+        <p>Based on supply chain optimization technology and research in humanitarian logistics, it covers everything from preparation before a disaster to the response afterward.</p>
+        <ul>
+          <li>Relief stockpile placement optimization</li>
+          <li>Optimization of relief supply transport from collection points to shelters</li>
+          <li>Optimization of a priori routes for shelters and collection points</li>
+          <li>Data collection schedule optimization with helicopters and drones</li>
+          <li>Rescue scheduling optimization</li>
+        </ul>
+        <p><a class="more" href="{{root}}en/solutions/humanitarian_logistics/" target="_blank" rel="noopener">Disaster preparedness planning optimization</a></p>
+      </div>
+    </div>
+    <div class="actions center mt-m fade-in">
+      <a class="btn" href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">See details on AGI4OPT</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="demo">
+  <div class="wrap">
+    <div class="sec-head fade-in">
+      <h2>Optimization Solver and Algorithm Demos</h2>
+      <p class="lead">Try MOAI Platform's solvers and algorithms solving problems in your browser.</p>
+    </div>
+    <div class="split wide-text top">
+      <div class="prose fade-in">
+        <h3>Problems you can try (explanations in Japanese)</h3>
+        <ul class="demo-probs">
+        <li><a href="https://scmopt.github.io/opt100/17gpp.html" target="_blank" rel="noopener">Graph partitioning</a></li>
+        <li><a href="https://scmopt.github.io/opt100/19gcp.html" target="_blank" rel="noopener">Graph coloring</a></li>
+        <li><a href="https://scmopt.github.io/opt100/34qap.html" target="_blank" rel="noopener">Quadratic assignment</a></li>
+        <li><a href="https://scmopt.github.io/opt100/57tsp.html" target="_blank" rel="noopener">Traveling salesman</a></li>
+        <li><a href="https://scmopt.github.io/opt100/18clique.html" target="_blank" rel="noopener">Maximum clique</a></li>
+        <li><a href="https://scmopt.github.io/opt100/76npp.html" target="_blank" rel="noopener">Number partitioning</a></li>
+        <li><a href="https://scmopt.github.io/opt100/77mkp.html" target="_blank" rel="noopener">Multi-constrained knapsack and N-queens</a></li>
+        </ul>
+        <div class="actions mt-m">
+          <a class="btn" href="https://moai-lab.cjr.shizuoka.ac.jp/demo/" target="_blank" rel="noopener">Try the demo</a>
+        </div>
+        <h3>Notes</h3>
+        <ul class="demo-notes">
+          <li>Computation runs on the spot, so large data may take time.</li>
+          <li>The demo version limits problem size and computation time. To solve larger problems, please <a href="{{root}}en/about/contact-us/" target="_blank" rel="noopener">contact us</a>.</li>
+          <li>Depending on network conditions, the demo may run slowly.</li>
+        </ul>
+      </div>
+      <div class="fade-in">
+        <div class="video"><iframe src="https://www.youtube.com/embed/26IsIgFBSyk" title="Demo video: graph partitioning, graph coloring, quadratic assignment and traveling salesman problems" allowfullscreen loading="lazy"></iframe></div>
+        <p class="demo-cap">Video (in Japanese): graph partitioning, graph coloring, quadratic assignment and traveling salesman problems</p>
+        <div class="video mt-m"><iframe src="https://www.youtube.com/embed/pMwsmMTOiAA" title="Demo video: maximum clique, number partitioning, multi-constrained knapsack and N-queens problems" allowfullscreen loading="lazy"></iframe></div>
+        <p class="demo-cap">Video (in Japanese): maximum clique, number partitioning, multi-constrained knapsack and N-queens problems</p>
+      </div>
+    </div>
+  </div>
+</section>

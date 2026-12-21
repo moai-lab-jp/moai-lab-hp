@@ -1,0 +1,305 @@
+<!-- {"title": "AMPL — Sales and Deployment Support for the Optimization Modeling Language", "description": "An overview of the AMPL modeling language for mathematical optimization: key features, practical strengths, supported commercial and open-source optimization solvers, seminars, manuals and free trials. MOAI Lab is the exclusive distributor of AMPL in Japan.", "nav": "products"} -->
+<section class="page-hero">
+  <div class="wrap">
+    <ol class="crumbs"><li><a href="{{root}}en/" target="_blank" rel="noopener">Home</a></li><li>Products</li><li>AMPL</li></ol>
+    <h1>AMPL</h1>
+    <p class="lead">The world-standard modeling language for mathematical optimization, which lets you write optimization models in a form close to mathematical notation.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head center fade-in">
+      <p class="lead"><strong>AMPL</strong> is a modeling language for describing mathematical optimization models. <br>It is used worldwide across a wide range of fields, including logistics, manufacturing, natural resources, energy, IT, finance and government.</p>
+    </div>
+    <div class="stats ampl-stats fade-in">
+      <div class="stat"><b>50+</b><span>Countries with organizations using AMPL</span></div>
+      <div class="stat"><b>$200B+</b><span>Revenue supported by AMPL optimization models</span></div>
+      <div class="stat"><b>$500M+</b><span>Operating cost savings from systems built with AMPL</span></div>
+    </div>
+    <p class="ampl-users fade-in"><span>Notable users</span>UPS, Siemens, Rio Tinto, U.S. Army, LinkedIn, ENGIE, O'Shaughnessy Asset Management and more</p>
+    <p class="ampl-note fade-in">* Figures published by the developer, AMPL Optimization Inc.</p>
+    <div class="ampl-agent fade-in">
+      <p><strong>MOAI Lab is the exclusive distributor of AMPL in Japan.</strong><br>We provide everything from sales of AMPL and optimization solvers to deployment support and technical support.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="features">
+  <div class="wrap">
+    <div class="sec-head fade-in">
+      <h2>Key Features of AMPL</h2>
+    </div>
+    <div class="grid cols-3">
+      <div class="card fade-in">
+        <h3>Write models like mathematics</h3>
+        <p>Variables, parameters, sets, objectives and constraints are expressed in a notation close to mathematics. Even complex models can be written concisely and readably.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>Separate model and data</h3>
+        <p>The model structure (variables, objectives, constraints) is managed separately from numerical data (coefficients, bounds, etc.). The same model can be reused with different data, which also makes large data easier to handle.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>Switch solvers freely</h3>
+        <p>AMPL handles many kinds of optimization problems, including linear, integer and nonlinear. Because models do not depend on a specific solver, once written they can be solved with whichever solver fits the problem type, size and budget.</p>
+        <p><a class="more" href="#commercial-solvers">See supported solvers</a></p>
+      </div>
+      <div class="card fade-in">
+        <h3>Faster as problems grow</h3>
+        <p>AMPL's engine is written in C, so it generates models much faster than Python-based modeling tools, and the gap widens with problem size. Its powerful presolve can even make problems solve faster than with the solver alone.</p>
+        <p><a class="more" href="https://note.com/moai_lab/n/ne58d2176ba3d" target="_blank" rel="noopener">Comparing AMPL, Pyomo, JuMP and GAMS (article in Japanese)</a></p>
+      </div>
+      <div class="card fade-in span-2">
+        <h3>Works well with AI</h3>
+        <p>Because AMPL has been used for many years, a large amount of AMPL code is included in AI training data, making it one of the languages AI handles well. MOAI Lab's AI agent <a href="https://agi.moai-lab.jp/agi4opt/" target="_blank" rel="noopener">AGI4OPT</a> also uses AMPL internally.</p>
+        <p class="note">Comparisons with other AI services (articles in Japanese)</p>
+        <ul class="link-list">
+          <li><a href="https://note.com/moai_lab/n/n044f403d1977" target="_blank" rel="noopener">Gurobot vs AGI4OPT (menu planning problem)</a></li>
+          <li><a href="https://note.com/moai_lab/n/nbf37f1eac804" target="_blank" rel="noopener">Gurobi vs AGI4OPT (2) (delivery planning)</a></li>
+          <li><a href="https://note.com/moai_lab/n/n8b531e28abf8" target="_blank" rel="noopener">Manus vs AGI4OPT (menu planning problem)</a></li>
+        </ul>
+        <p class="note fine">* These results are not due to AMPL alone; they also reflect the optimization know-how built into AGI4OPT.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="strengths">
+  <div class="wrap">
+    <div class="sec-head fade-in">
+      <h2>Three Strengths in Practice</h2>
+    </div>
+    <div class="grid cols-3">
+      <div class="card accent fade-in">
+        <h3>Proven stability and reliability</h3>
+        <p>AMPL was developed in 1985 at Bell Laboratories by Robert Fourer, David M. Gay and Brian W. Kernighan (co-author of <i>The C Programming Language</i>). For 40 years since, it has been used by companies, government agencies and research institutions around the world. Stability backed by this track record matters in operations where failure is not an option.</p>
+      </div>
+      <div class="card accent fade-in">
+        <h3>Embed it anywhere</h3>
+        <p>Official APIs for Python, R, C#, C++, Java and MATLAB come free with every license. You can generate, update and solve models from your existing systems, bringing optimization into your current workflow as it is. Main integrations are listed in the table below.</p>
+      </div>
+      <div class="card accent fade-in">
+        <h3>Resilient to the unexpected</h3>
+        <p>A model you thought was linear turns out to need nonlinear terms or integer variables; a problem grows larger than expected. This happens all the time in optimization projects. With AMPL, you can easily move from a free solver to a commercial one, or develop quickly with a commercial solver and run in production with a free one.</p>
+      </div>
+    </div>
+    <div class="integrations mt-m fade-in">
+      <h3>Main Integrations</h3>
+      <table>
+        <tbody>
+          <tr><th>Programming language APIs</th><td>Python (amplpy), R, C#, C++, Java, MATLAB</td></tr>
+          <tr><th>Data</th><td>pandas, NumPy, Excel, CSV, MySQL, Microsoft SQL Server, PostgreSQL</td></tr>
+          <tr><th>Development environments</th><td>Google Colab, VS Code, Jupyter Notebook</td></tr>
+          <tr><th>Cloud and computing</th><td>AWS, Microsoft Azure, Google Cloud, Docker, NEOS Server, batch processing, parallel computing</td></tr>
+          <tr><th>Applications</th><td>Streamlit</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Source: <a href="https://ampl.com/products/ampl/integrations/" target="_blank" rel="noopener">AMPL official website (Integrations)</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="commercial-solvers">
+  <div class="wrap">
+    <div class="sec-head fade-in">
+      <h2>Commercial Optimization Solvers</h2>
+      <p class="lead">MOAI Lab offers the following commercial solvers.</p>
+    </div>
+    <h3 class="solver-group fade-in">Linear and mixed-integer optimization (LP, MIP)</h3>
+    <div class="grid cols-4">
+      <div class="card fade-in">
+        <h3>Gurobi Optimizer</h3>
+        <p>An industry-leading solver for linear (LP), mixed-integer (MIP) and quadratic (QP) optimization, known for its speed, stability and strength on large problems.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>IBM ILOG CPLEX</h3>
+        <p>A solver that delivers high performance on large linear and mixed-integer optimization problems, featuring stable algorithms.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>FICO Xpress</h3>
+        <p>A solver for complex linear and mixed-integer models, offering high performance and flexibility.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>COPT</h3>
+        <p>A solver for linear and integer optimization problems. It incorporates the latest algorithms, combining speed with strength on large problems.</p>
+      </div>
+    </div>
+    <h3 class="solver-group fade-in">Nonlinear and global optimization (NLP, MINLP)</h3>
+    <div class="grid cols-3">
+      <div class="card fade-in">
+        <h3>Artelys Knitro</h3>
+        <p>A nonlinear optimization solver for large problems, with advanced algorithms.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>CONOPT</h3>
+        <p>A solver suited to smooth nonlinear problems, widely used in engineering and economics.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>SNOPT</h3>
+        <p>A solver for sparse, large-scale nonlinear models, especially suited to aerospace and engineering.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>MINOS</h3>
+        <p>A solver that reliably solves constrained nonlinear optimization problems, often used in energy and logistics.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>BARON</h3>
+        <p>A global optimization solver that can guarantee a globally optimal solution even for nonconvex problems.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="open-source-solvers">
+  <div class="wrap">
+    <div class="sec-head fade-in">
+      <h2>Open-Source Optimization Solvers</h2>
+    </div>
+    <h3 class="solver-group fade-in">Linear and mixed-integer optimization (LP, MIP)</h3>
+    <div class="grid cols-3">
+      <div class="card fade-in">
+        <h3>CBC</h3>
+        <p>COIN Branch and Cut (CBC) is an open-source mixed-integer linear optimization (MILP) solver written in C++. It can be used as a stand-alone program or as a library for building custom branch-and-cut solvers.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>HiGHS</h3>
+        <p>An open-source solver for linear (LP), mixed-integer (MIP) and convex quadratic (QP) optimization. Developed in C++ and released under the MIT license, it can be used from C, Python, Julia, Rust, JavaScript, Fortran, C# and more.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>SCIP</h3>
+        <p>One of the fastest non-commercial mixed-integer optimization (MIP) solvers. It also handles mixed-integer nonlinear optimization (MINLP) and is used as a framework for implementing custom algorithms such as branch-cut-and-price.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>GCG</h3>
+        <p>A mixed-integer optimization (MIP) solver that uses decomposition. It automatically detects model structure and applies Dantzig-Wolfe or Benders decomposition, so you do not need to specify how to decompose the problem.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>NVIDIA cuOpt</h3>
+        <p>An open-source optimization engine that accelerates computation with GPUs, aiming to solve large linear (LP) and mixed-integer (MIP) optimization problems quickly. Requires an NVIDIA GPU and Linux (WSL2 on Windows).</p>
+      </div>
+    </div>
+    <h3 class="solver-group fade-in">Nonlinear and mixed-integer nonlinear optimization (NLP, MINLP)</h3>
+    <div class="grid cols-3">
+      <div class="card fade-in">
+        <h3>IPOPT</h3>
+        <p>An open-source solver for large-scale nonlinear optimization. It targets continuous optimization problems with smooth constraints and reliably solves models with tens of thousands of variables and constraints.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>Bonmin</h3>
+        <p>An open-source solver for mixed-integer nonlinear optimization (MINLP). It combines branch-and-bound with interior-point methods to efficiently solve models mixing integer and continuous variables.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>Couenne</h3>
+        <p>An open-source solver that finds globally optimal solutions to nonconvex mixed-integer nonlinear optimization (MINLP) problems, combining spatial branch-and-bound with linearization and bound-tightening techniques.</p>
+      </div>
+    </div>
+    <p class="note solver-src fade-in">For details on each solver, see the <a href="https://dev.ampl.com/solvers/index.html" target="_blank" rel="noopener">solver list on the AMPL official website</a>.</p>
+  </div>
+</section>
+
+<section class="sec alt" id="solver-problems">
+  <div class="wrap">
+    <div class="sec-head fade-in">
+      <h2>Problem Types by Solver</h2>
+    </div>
+    <div class="grid cols-2 solver-tables">
+      <figure class="figure fade-in">
+        <img src="{{root}}assets/img/products-ampl-7bc6d73f.webp" alt="Table of problem classes supported by each solver (LP, MILP, QP, MIQP, QCP, Conic, NLP)" loading="lazy">
+      </figure>
+      <figure class="figure fade-in">
+        <img src="{{root}}assets/img/products-ampl-fb603d72.webp" alt="Table of problem classes supported by nonlinear solvers (NLP, MINLP, Global, MP)" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="seminar">
+  <div class="wrap">
+    <div class="sec-head fade-in">
+      <h2>AMPL Seminar (in Japanese)</h2>
+    </div>
+    <div class="prose fade-in">
+      <p>A seminar on using AMPL to accelerate the development of optimization solutions. The slides (PDF) are also available.</p>
+      <div class="video"><iframe src="https://www.youtube.com/embed/8hO-QA6hTog" title="Seminar on accelerating optimization solution development with the AMPL modeling tool" allowfullscreen loading="lazy"></iframe></div>
+      <p><a href="https://drive.google.com/file/d/1LaskyVI9Cm-SDQdAEhT63hSHqIRO9mjb/view?usp=drive_link" target="_blank" rel="noopener">Seminar slides: accelerating optimization solution development with AMPL (PDF)</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="resources">
+  <div class="wrap">
+    <div class="grid cols-2 res-grid">
+      <div class="prose fade-in">
+        <h2>Manuals (in Japanese)</h2>
+        <p><a href="https://drive.google.com/file/d/1iQV4CAT7NMGuYB_4zmLAnpyK2_c29VgV/view?usp=sharing" target="_blank" rel="noopener"><strong>AMPL user guide</strong></a></p>
+        <p><a href="https://scmopt.github.io/ampl/" target="_blank" rel="noopener"><strong>AMPL Japanese manual</strong></a></p>
+      </div>
+      <div class="prose fade-in">
+        <h2>Related Books (in Japanese)</h2>
+        <ul class="book-list">
+          <li><a href="{{root}}resources/news/ampl数理計画のためのモデリング言語/" target="_blank" rel="noopener"><i>AMPL: A Modeling Language for Mathematical Programming</i> (Japanese edition)</a><a class="buy" href="https://www.amazon.co.jp/dp/B0HJMWWZ88" target="_blank" rel="noopener">Amazon</a><span>The Japanese edition of the standard AMPL book (fundamentals)</span></li>
+          <li><a href="{{root}}resources/news/数理最適化-人工知能-moai数理最適化ハンズオン/" target="_blank" rel="noopener"><i>Hands-on Mathematical Optimization: AMPL + Python = amplpy</i></a><a class="buy" href="https://www.amazon.co.jp/dp/B0HLRZSZ4K" target="_blank" rel="noopener">Amazon</a><span>A practical book solving about 50 real problems with AMPL and Python (applications)</span></li>
+          <li><a href="https://www.kindaikagaku.co.jp/book_list/detail/9784764961715/" target="_blank" rel="noopener"><i>Even Newer Mathematical Optimization: Solving with AMPL and Python</i></a><span>By Mikio Kubo, Masakazu Muramatsu and J. P. Pedroso (Kindai Kagaku Sha)</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="trial">
+  <div class="wrap">
+    <div class="sec-head fade-in">
+      <h2>Free Trials</h2>
+      <p class="lead">You can try AMPL in three ways, depending on your purpose.</p>
+    </div>
+    <div class="grid cols-3 trial-cards">
+      <div class="card accent fade-in">
+        <h3>Free trial of the commercial version</h3>
+        <p class="trial-meta">Period: 1 month</p>
+        <p>Try AMPL and solvers with the same features as the commercial version. Licenses are issued by MOAI Lab (for customers in Japan).</p>
+        <a class="more" href="{{root}}en/about/contact-us/" target="_blank" rel="noopener">Apply via the contact form</a>
+      </div>
+      <div class="card fade-in">
+        <h3>Free demo version</h3>
+        <p class="trial-meta">Limited number of variables</p>
+        <p>Check how AMPL is written and how it works on small problems.</p>
+        <a class="more" href="https://portal.ampl.com/account/MOAI/" target="_blank" rel="noopener">Download from the AMPL portal (Japan only)</a>
+      </div>
+      <div class="card fade-in">
+        <h3>Academic version</h3>
+        <p class="trial-meta">For universities and research institutions</p>
+        <p>The free version uses online authentication only and requires an internet connection. If you need offline authentication, please consider the paid version.</p>
+        <a class="more" href="https://ampl.com/start-free-now/" target="_blank" rel="noopener">Apply on the AMPL (U.S.) website</a>
+      </div>
+    </div>
+    <div class="portal-alert portal-row mt-m fade-in">
+      <div class="portal-text">
+      <p class="portal-alert-title">There are two AMPL portals: one for Japan and one in the U.S.</p>
+      <ul>
+        <li><strong>Commercial licenses (Japan)</strong>: you must register on the Japan-only portal to check and manage your licenses.</li>
+        <li><strong>AMPL Community Edition and free academic licenses</strong>: available only from the <a href="https://ampl.com/start-free-now/" target="_blank" rel="noopener">U.S. portal</a>.</li>
+      </ul>
+      </div>
+      <div class="portal-cta">
+        <a class="btn" href="https://portal.ampl.com/account/MOAI/" target="_blank" rel="noopener">AMPL portal (Japan only)</a>
+        <span class="portal-url">https://portal.ampl.com/account/MOAI/</span>
+        <span class="portal-check">Make sure the URL ends with "MOAI/"</span>
+      </div>
+    </div>
+    <div class="split wide-text top mt-l fade-in">
+      <div class="prose trial-notes">
+        <h3>Please note</h3>
+        <ul>
+          <li>The <a href="https://drive.google.com/file/d/1oDyojR8PbdaCEZPGIN9B8xlubXABlkgl/view?usp=drive_link" target="_blank" rel="noopener">AMPL Terms of Use and End User License Agreement</a> include the terms of use of the commercial solvers it works with (Gurobi, CPLEX, Xpress, etc.). <strong>By using the software, you are deemed to have agreed to the latest terms.</strong></li>
+          <li>License inquiries, issuance and purchases from within Japan are handled by MOAI Lab, the exclusive distributor.</li>
+          <li>Free licenses use online authentication and work only with an internet connection.</li>
+        </ul>
+      </div>
+      <div class="video"><iframe src="https://www.youtube.com/embed/zO1PYsnUqgs" title="AMPL introduction video" allowfullscreen loading="lazy"></iframe></div>
+    </div>
+    <div class="actions center mt-l">
+      <a class="btn" href="{{root}}en/about/contact-us/" target="_blank" rel="noopener">Consultation and pricing inquiries</a>
+    </div>
+    <p class="page-disclaimer">* If the content of this page differs from the <a href="https://ampl.com/" target="_blank" rel="noopener">AMPL official website</a>, the official website takes precedence.</p>
+  </div>
+</section>

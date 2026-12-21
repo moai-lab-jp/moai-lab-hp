@@ -109,13 +109,32 @@ NAV = {
     ],
     "en": [
         ("Home", "en/"),
-        ("MOAI Platform", [
-            ("Supply Chain Optimization", "en/moai-platform/supply-chain-optimization-platform/"),
-            ("Energy Optimization", "en/moai-platform/energy-optimization-platform/"),
-            ("Workforce Optimization", "en/moai-platform/workforce-planning-platform/"),
-        ], "moai-platform"),
-        ("About Us", "en/about/about-us/"),
-        ("Contact Form", "en/about/contact-us/"),
+        ("Solutions", [
+            ("Logistics Network Optimization", "en/solutions/supply-chain-design-solution/"),
+            ("Demand Forecasting & Inventory", "en/solutions/forecasting-inventory-solution/"),
+            ("Pricing & Ordering Optimization", "en/solutions/retail-solution/"),
+            ("Production Planning & Scheduling", "en/solutions/manufacturing-solution/"),
+            ("Delivery & Transportation Planning", "en/solutions/distribution-solution/"),
+            ("Shift Scheduling & Staffing", "en/solutions/workforce-planning-solution/"),
+            ("Power Supply & Energy Planning", "en/solutions/energy-solution/"),
+            ("Disaster Preparedness Planning", "en/solutions/humanitarian_logistics/"),
+        ], "solutions"),
+        ("Products", [
+            ("MOAI Platform", "en/products/moai-platform/"),
+            ("MOAI SaaS", "https://saas.moai-lab.jp/"),
+            ("AGI4OPT", "https://agi.moai-lab.jp/"),
+            ("AMPL", "en/products/ampl/"),
+        ], "products"),
+        ("Demos", "en/demo/"),
+        ("Resources", [
+            ("News", "en/resources/news/"),
+            ("Our Technology", "en/resources/technology-intro/"),
+            ("FAQs", "en/resources/faqs/"),
+        ], "resources"),
+        ("About", [
+            ("About Us", "en/about/about-us/"),
+            ("Contact", "en/about/contact-us/"),
+        ], "about"),
     ],
 }
 
@@ -137,8 +156,12 @@ TEXT = {
         "lang_label": "日本語", "lang_href": "", "home_href": "en/",
         "tagline": "MOAI Technology fuses Mathematical Optimization (MO) and AI to optimize business decision-making.",
         "copyright": "MOAI Lab Inc. 2024-2026",
-        "foot_cta": [],
-        "foot_legal": [("Privacy Policy", "en/about/privacy-policy/")],
+        "foot_cta": [
+            ("Free Consultation", "From individual functions such as modules and skills to complete SaaS applications, we flexibly support cloud, API integration and on-premises deployment, and propose the best plan for your company size and goals.", "Free consultation", "en/about/contact-us/"),
+            ("Demos and Trials", "Try optimization solver demos in your browser, request an AGI4OPT demo, or start a free AMPL trial.", "Demos and trials", "en/demo/"),
+            ("Our Technology", "Learn about the technologies behind our products: mathematical optimization, metaheuristics, MOAI, AI agents and more.", "Our technology", "en/resources/technology-intro/"),
+        ],
+        "foot_legal": [("Information Security Policy", "en/about/security-policy/"), ("Privacy Policy", "en/about/privacy-policy/")],
     },
 }
 
@@ -148,6 +171,21 @@ ALTERNATES = {
     "about/about-us/": "en/about/about-us/",
     "about/contact-us/": "en/about/contact-us/",
     "about/privacy-policy/": "en/about/privacy-policy/",
+    "about/security-policy/": "en/about/security-policy/",
+    "demo/": "en/demo/",
+    "products/moai-platform/": "en/products/moai-platform/",
+    "products/ampl/": "en/products/ampl/",
+    "resources/news/": "en/resources/news/",
+    "resources/technology-intro/": "en/resources/technology-intro/",
+    "resources/faqs/": "en/resources/faqs/",
+    "solutions/supply-chain-design-solution/": "en/solutions/supply-chain-design-solution/",
+    "solutions/forecasting-inventory-solution/": "en/solutions/forecasting-inventory-solution/",
+    "solutions/retail-solution/": "en/solutions/retail-solution/",
+    "solutions/manufacturing-solution/": "en/solutions/manufacturing-solution/",
+    "solutions/distribution-solution/": "en/solutions/distribution-solution/",
+    "solutions/workforce-planning-solution/": "en/solutions/workforce-planning-solution/",
+    "solutions/energy-solution/": "en/solutions/energy-solution/",
+    "solutions/humanitarian_logistics/": "en/solutions/humanitarian_logistics/",
 }
 
 # Google Analytics 4

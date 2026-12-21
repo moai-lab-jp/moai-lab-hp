@@ -8,6 +8,26 @@
       "permanent": true
     },
     {
+      "source": "/en/moai-platform/supply-chain-optimization-platform/",
+      "destination": "/en/products/moai-platform/",
+      "permanent": true
+    },
+    {
+      "source": "/en/moai-platform/energy-optimization-platform/",
+      "destination": "/en/solutions/energy-solution/",
+      "permanent": true
+    },
+    {
+      "source": "/en/moai-platform/workforce-planning-platform/",
+      "destination": "/en/solutions/workforce-planning-solution/",
+      "permanent": true
+    },
+    {
+      "source": "/en/moai-platform/",
+      "destination": "/en/products/moai-platform/",
+      "permanent": true
+    },
+    {
       "source": "/home",
       "has": [
         {
