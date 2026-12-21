@@ -77,13 +77,13 @@ NAV = {
     "ja": [
         ("Home", ""),
         ("Solutions", [
-            ("サプライチェーン設計", "solutions/supply-chain-design-solution/"),
+            ("物流ネットワーク最適化", "solutions/supply-chain-design-solution/"),
             ("需要予測・在庫最適化", "solutions/forecasting-inventory-solution/"),
-            ("小売・流通", "solutions/retail-solution/"),
+            ("価格・発注最適化", "solutions/retail-solution/"),
             ("生産計画・スケジューリング", "solutions/manufacturing-solution/"),
             ("配送・輸送計画", "solutions/distribution-solution/"),
             ("シフト・人員配置", "solutions/workforce-planning-solution/"),
-            ("電力・エネルギー", "solutions/energy-solution/"),
+            ("電力需給・エネルギー計画", "solutions/energy-solution/"),
             ("防災計画", "solutions/humanitarian_logistics/"),
         ], "solutions"),
         ("Products", [

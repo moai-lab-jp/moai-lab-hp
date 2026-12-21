@@ -77,3 +77,24 @@
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
   targets.forEach(function (el) { observer.observe(el); });
 })();
+
+// Solutions：業種で絞り込む
+(function () {
+  var bar = document.querySelector('.ind-filter');
+  var grid = document.getElementById('sol-grid');
+  if (!bar || !grid) return;
+  bar.addEventListener('click', function (e) {
+    var btn = e.target.closest('button');
+    if (!btn) return;
+    var ind = btn.getAttribute('data-ind');
+    bar.querySelectorAll('button').forEach(function (b) {
+      var on = b === btn;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', String(on));
+    });
+    grid.querySelectorAll('.card').forEach(function (c) {
+      var list = (c.getAttribute('data-ind') || '').split(' ');
+      c.classList.toggle('ind-hidden', ind !== 'all' && list.indexOf(ind) < 0);
+    });
+  });
+})();

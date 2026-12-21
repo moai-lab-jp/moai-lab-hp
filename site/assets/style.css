@@ -896,3 +896,14 @@ main h2, main h3, .sec-head.center .lead, .cta-band p, .mini-cta p, .hero .lead 
 
 /* 数字カード：説明文を語の途中で折り返さない */
 .stat span .w { display: inline-block; margin-top: 0; white-space: nowrap; }
+
+/* Solutions：業種で絞り込むボタンと業種タグ */
+.ind-filter { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin: 8px 0 28px; }
+.ind-filter-label { font-size: 0.9rem; font-weight: 700; color: var(--text-sub, #555); margin-right: 4px; }
+.ind-filter button { font: inherit; font-size: 0.85rem; font-weight: 500; padding: 6px 16px; border-radius: 100px; border: 1px solid #c9d3e3; background: #fff; color: #1f2a44; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+.ind-filter button:hover { border-color: var(--accent-blue-light); }
+.ind-filter button.on { background: var(--accent-blue-light); border-color: var(--accent-blue-light); color: #fff; }
+.card .ind-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+.card .ind-tags span { font-size: 0.72rem; line-height: 1.6; padding: 1px 8px; border-radius: 100px; background: #eef2f8; color: #4a5875; }
+.card.ind-hidden { display: none; }
+

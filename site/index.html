@@ -44,7 +44,7 @@
       <button class="nav-toggle" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
       <nav class="site-nav" id="site-nav" aria-label="メニュー">
         <a href="" aria-current="page">Home</a>
-        <div class="nav-item"><button type="button" aria-expanded="false">Solutions</button><div class="nav-drop"><a href="solutions/supply-chain-design-solution/">サプライチェーン設計</a><a href="solutions/forecasting-inventory-solution/">需要予測・在庫最適化</a><a href="solutions/retail-solution/">小売・流通</a><a href="solutions/manufacturing-solution/">生産計画・スケジューリング</a><a href="solutions/distribution-solution/">配送・輸送計画</a><a href="solutions/workforce-planning-solution/">シフト・人員配置</a><a href="solutions/energy-solution/">電力・エネルギー</a><a href="solutions/humanitarian_logistics/">防災計画</a></div></div>
+        <div class="nav-item"><button type="button" aria-expanded="false">Solutions</button><div class="nav-drop"><a href="solutions/supply-chain-design-solution/">物流ネットワーク最適化</a><a href="solutions/forecasting-inventory-solution/">需要予測・在庫最適化</a><a href="solutions/retail-solution/">価格・発注最適化</a><a href="solutions/manufacturing-solution/">生産計画・スケジューリング</a><a href="solutions/distribution-solution/">配送・輸送計画</a><a href="solutions/workforce-planning-solution/">シフト・人員配置</a><a href="solutions/energy-solution/">電力需給・エネルギー計画</a><a href="solutions/humanitarian_logistics/">防災計画</a></div></div>
         <div class="nav-item"><button type="button" aria-expanded="false">Products</button><div class="nav-drop"><a href="products/moai-platform/">MOAI Platform</a><a href="https://saas.moai-lab.jp/" target="_blank" rel="noopener">MOAI SaaS</a><a href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPT</a><a href="products/ampl/">AMPL</a></div></div>
         <a href="seminar/">セミナー</a>
         <a href="demo/">デモ</a>
@@ -221,48 +221,65 @@
       <p class="section-label">Solutions</p>
       <h2>MOAI Optimization Solutions</h2>
       <p class="lead"><strong>「8割がモデリング、2割がアルゴリズム」と言われるほど、最適化には実務理解と理論を融合したモデル設計が不可欠です。</strong></p>
-      <p class="lead"><span class="sent">現場の制約と経営目標を数理モデルに落とし込み、</span><span class="sent">部門ごとの最適化はもちろん、全社最適の視点から成果につながるソリューションをご提案します。</span></p>
+      <p class="lead"><span class="sent">現場の制約と経営目標を数理モデルに落とし込み、</span><span class="sent">部門ごとの最適化はもちろん、</span><span class="sent">各種の最適化を自由に組み合わせた統合最適化により、</span><span class="sent">全社最適の視点から成果につながるソリューションをご提案します。</span></p>
     </div>
-    <div class="grid cols-4">
-      <div class="card fade-in">
+    <div class="ind-filter fade-in" role="group" aria-label="業種で絞り込む">
+      <span class="ind-filter-label">業種で絞り込む：</span>
+      <button type="button" class="on" data-ind="all" aria-pressed="true">すべて</button>
+      <button type="button" data-ind="mfg" aria-pressed="false">製造</button>
+      <button type="button" data-ind="logi" aria-pressed="false">物流・運輸</button>
+      <button type="button" data-ind="retail" aria-pressed="false">小売・流通</button>
+      <button type="button" data-ind="energy" aria-pressed="false">電力・エネルギー</button>
+      <button type="button" data-ind="public" aria-pressed="false">自治体・公共</button>
+    </div>
+    <div class="grid cols-4" id="sol-grid">
+      <div class="card fade-in" data-ind="energy">
         <div class="thumb"><img width="604" height="427" src="assets/img/home-4cae732e.jpg" alt="電力・エネルギーの最適化" loading="lazy"></div>
         <h3><a href="solutions/energy-solution/" target="_blank" rel="noopener">発電・需給計画を最適化したい</a></h3>
-        <p class="kicker">電力・エネルギー</p>
+        <p class="kicker">電力需給・エネルギー計画</p>
+        <p class="ind-tags"><span>電力・エネルギー</span></p>
       </div>
-      <div class="card fade-in">
-        <div class="thumb"><img width="1024" height="720" src="assets/img/home-455c4a56.webp" alt="サプライチェーン設計の最適化" loading="lazy"></div>
+      <div class="card fade-in" data-ind="mfg logi public">
+        <div class="thumb"><img width="1024" height="720" src="assets/img/home-455c4a56.webp" alt="物流ネットワークの最適化" loading="lazy"></div>
         <h3><a href="solutions/supply-chain-design-solution/" target="_blank" rel="noopener">拠点や物流網を見直したい</a></h3>
-        <p class="kicker">サプライチェーン設計</p>
+        <p class="kicker">物流ネットワーク最適化</p>
+        <p class="ind-tags"><span>製造</span><span>物流・運輸</span><span>自治体・公共</span></p>
       </div>
-      <div class="card fade-in">
+      <div class="card fade-in" data-ind="mfg">
         <div class="thumb"><img width="515" height="358" src="assets/img/home-ec1cc6d8.webp" alt="生産計画・スケジューリングの最適化" loading="lazy"></div>
         <h3><a href="solutions/manufacturing-solution/" target="_blank" rel="noopener">生産計画を効率よく立てたい</a></h3>
         <p class="kicker">生産計画・スケジューリング</p>
+        <p class="ind-tags"><span>製造</span></p>
       </div>
-      <div class="card fade-in">
+      <div class="card fade-in" data-ind="mfg logi retail public">
         <div class="thumb"><img width="512" height="356" src="assets/img/home-414a484b.webp" alt="配送・輸送計画の最適化" loading="lazy"></div>
         <h3><a href="solutions/distribution-solution/" target="_blank" rel="noopener">配送ルート・配車を効率化したい</a></h3>
         <p class="kicker">配送・輸送計画</p>
+        <p class="ind-tags"><span>製造</span><span>物流・運輸</span><span>小売・流通</span><span>自治体・公共</span></p>
       </div>
-      <div class="card fade-in">
+      <div class="card fade-in" data-ind="mfg retail">
         <div class="thumb"><img width="640" height="443" src="assets/img/home-5c61080a.webp" alt="需要予測・在庫最適化" loading="lazy"></div>
         <h3><a href="solutions/forecasting-inventory-solution/" target="_blank" rel="noopener">在庫を減らし、欠品も防ぎたい</a></h3>
         <p class="kicker">需要予測・在庫最適化</p>
+        <p class="ind-tags"><span>製造</span><span>小売・流通</span></p>
       </div>
-      <div class="card fade-in">
-        <div class="thumb"><img width="800" height="600" src="assets/img/solutions-retail.webp" alt="小売・流通の最適化" loading="lazy"></div>
+      <div class="card fade-in" data-ind="retail">
+        <div class="thumb"><img width="800" height="600" src="assets/img/solutions-retail.webp" alt="価格・発注の最適化" loading="lazy"></div>
         <h3><a href="solutions/retail-solution/" target="_blank" rel="noopener">発注・在庫・価格を最適化したい</a></h3>
-        <p class="kicker">小売・流通</p>
+        <p class="kicker">価格・発注最適化</p>
+        <p class="ind-tags"><span>小売・流通</span></p>
       </div>
-      <div class="card fade-in">
+      <div class="card fade-in" data-ind="mfg logi retail">
         <div class="thumb"><img width="512" height="352" src="assets/img/home-c250d119.webp" alt="シフト・人員配置の最適化" loading="lazy"></div>
         <h3><a href="solutions/workforce-planning-solution/" target="_blank" rel="noopener">シフト・人員配置を自動で作りたい</a></h3>
         <p class="kicker">シフト・人員配置</p>
+        <p class="ind-tags"><span>製造</span><span>物流・運輸</span><span>小売・流通</span></p>
       </div>
-      <div class="card fade-in">
+      <div class="card fade-in" data-ind="public">
         <div class="thumb"><img width="975" height="671" src="assets/img/home-12b16bcb.webp" alt="防災計画の最適化" loading="lazy"></div>
         <h3><a href="solutions/humanitarian_logistics/" target="_blank" rel="noopener">災害時の物資輸送・拠点配置を計画したい</a></h3>
         <p class="kicker">防災計画</p>
+        <p class="ind-tags"><span>自治体・公共</span></p>
       </div>
     </div>
     <div class="cta-band fade-in">
@@ -325,7 +342,7 @@
         <a class="brand" href=""><img src="assets/img/moai-logo.png" alt="" width="39" height="34"><span class="mark">MOAI Lab</span></a>
         <p>数理最適化とAIで、予測や分析だけでは終わらない最適な計画を導き、企業の意思決定の最適化・自動化を支援します。</p>
       </div>
-      <div><h2>Solutions</h2><ul><li><a href="solutions/supply-chain-design-solution/">サプライチェーン設計</a></li><li><a href="solutions/forecasting-inventory-solution/">需要予測・在庫最適化</a></li><li><a href="solutions/retail-solution/">小売・流通</a></li><li><a href="solutions/manufacturing-solution/">生産計画・スケジューリング</a></li><li><a href="solutions/distribution-solution/">配送・輸送計画</a></li><li><a href="solutions/workforce-planning-solution/">シフト・人員配置</a></li><li><a href="solutions/energy-solution/">電力・エネルギー</a></li><li><a href="solutions/humanitarian_logistics/">防災計画</a></li></ul></div><div><h2>Products</h2><ul><li><a href="products/moai-platform/">MOAI Platform</a></li><li><a href="https://saas.moai-lab.jp/" target="_blank" rel="noopener">MOAI SaaS</a></li><li><a href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPT</a></li><li><a href="products/ampl/">AMPL</a></li></ul></div><div><h2>Resources</h2><ul><li><a href="resources/news/">News</a></li><li><a href="resources/technology-intro/">技術紹介</a></li><li><a href="resources/blog/">ブログ</a></li><li><a href="resources/faqs/">FAQs</a></li></ul></div><div><h2>About</h2><ul><li><a href="about/about-us/">企業情報</a></li><li><a href="about/contact-us/">お問い合わせ</a></li><li><a href="about/service_pamphlet_download/">資料ダウンロード</a></li><li><a href="about/eula/">商品・サービス利用規約</a></li></ul></div><div><h2>Menu</h2><ul><li><a href="">Home</a></li><li><a href="seminar/">セミナー</a></li><li><a href="demo/">デモ</a></li><li><a href="about/mailinglist/">メーリングリスト</a></li><li><a href="en/">English</a></li></ul></div><div><h2>Follow</h2><ul><li><a href="https://www.youtube.com/@MOAI_Lab/featured" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://note.com/moai_lab" target="_blank" rel="noopener">note</a></li><li><a href="https://www.linkedin.com/company/moai-lab/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://x.com/mickeykubo" target="_blank" rel="noopener">X</a></li><li><a href="https://www.facebook.com/people/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%EF%BC%AD%EF%BC%AF%EF%BC%A1%EF%BC%A9%EF%BC%AC%EF%BD%81%EF%BD%82/61571785883755/" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+      <div><h2>Solutions</h2><ul><li><a href="solutions/supply-chain-design-solution/">物流ネットワーク最適化</a></li><li><a href="solutions/forecasting-inventory-solution/">需要予測・在庫最適化</a></li><li><a href="solutions/retail-solution/">価格・発注最適化</a></li><li><a href="solutions/manufacturing-solution/">生産計画・スケジューリング</a></li><li><a href="solutions/distribution-solution/">配送・輸送計画</a></li><li><a href="solutions/workforce-planning-solution/">シフト・人員配置</a></li><li><a href="solutions/energy-solution/">電力需給・エネルギー計画</a></li><li><a href="solutions/humanitarian_logistics/">防災計画</a></li></ul></div><div><h2>Products</h2><ul><li><a href="products/moai-platform/">MOAI Platform</a></li><li><a href="https://saas.moai-lab.jp/" target="_blank" rel="noopener">MOAI SaaS</a></li><li><a href="https://agi.moai-lab.jp/" target="_blank" rel="noopener">AGI4OPT</a></li><li><a href="products/ampl/">AMPL</a></li></ul></div><div><h2>Resources</h2><ul><li><a href="resources/news/">News</a></li><li><a href="resources/technology-intro/">技術紹介</a></li><li><a href="resources/blog/">ブログ</a></li><li><a href="resources/faqs/">FAQs</a></li></ul></div><div><h2>About</h2><ul><li><a href="about/about-us/">企業情報</a></li><li><a href="about/contact-us/">お問い合わせ</a></li><li><a href="about/service_pamphlet_download/">資料ダウンロード</a></li><li><a href="about/eula/">商品・サービス利用規約</a></li></ul></div><div><h2>Menu</h2><ul><li><a href="">Home</a></li><li><a href="seminar/">セミナー</a></li><li><a href="demo/">デモ</a></li><li><a href="about/mailinglist/">メーリングリスト</a></li><li><a href="en/">English</a></li></ul></div><div><h2>Follow</h2><ul><li><a href="https://www.youtube.com/@MOAI_Lab/featured" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://note.com/moai_lab" target="_blank" rel="noopener">note</a></li><li><a href="https://www.linkedin.com/company/moai-lab/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://x.com/mickeykubo" target="_blank" rel="noopener">X</a></li><li><a href="https://www.facebook.com/people/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%EF%BC%AD%EF%BC%AF%EF%BC%A1%EF%BC%A9%EF%BC%AC%EF%BD%81%EF%BD%82/61571785883755/" target="_blank" rel="noopener">Facebook</a></li></ul></div>
     </div>
     <div class="wrap foot-bottom">
       <span>© MOAI Lab Inc. 2024-2026</span>
