@@ -93,13 +93,13 @@ NAV = {
             ("AGI4OPT", "https://agi.moai-lab.jp/"),
             ("AMPL", "products/ampl/"),
         ], "products"),
-        ("セミナー", "seminar/"),
-        ("デモ", "demo/"),
+        ("Seminar", "seminar/"),
+        ("Demo", "demo/"),
         ("Resources", [
-            ("News", "resources/news/"),
+            ("ニュース", "resources/news/"),
             ("技術紹介", "resources/technology-intro/"),
             ("ブログ", "resources/blog/"),
-            ("FAQs", "resources/faqs/"),
+            ("よくある質問", "resources/faqs/"),
         ], "resources"),
         ("About", [
             ("企業情報", "about/about-us/"),
